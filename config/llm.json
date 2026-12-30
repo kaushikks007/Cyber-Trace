@@ -1,0 +1,8 @@
+{
+  "provider": "ollama",
+  "ollama_url": "http://127.0.0.1:11434",
+  "openai_url": "http://127.0.0.1:1234/v1",
+  "model": "cybertrace-ai:latest",
+  "temperature": 0.2,
+  "timeout_sec": 180
+}

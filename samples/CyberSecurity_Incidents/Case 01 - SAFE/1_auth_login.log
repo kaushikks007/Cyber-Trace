@@ -1,0 +1,25 @@
+2026-12-30T08:30:06Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-01 app=slack-sso
+2026-12-30T08:30:42Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-01 app=jira-app
+2026-12-30T08:31:13Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:31:51Z host=WKSTN-SAFE-01 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:32:30Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=KEY mfa=CERT host=WKSTN-SAFE-01 app=jira-app
+2026-12-30T08:33:00Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-SAFE-01 app=corp-portal
+2026-12-30T08:33:40Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-01 app=slack-sso
+2026-12-30T08:34:17Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:34:52Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-SAFE-01 app=corp-portal
+2026-12-30T08:35:24Z host=WKSTN-SAFE-01 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:36:00Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-01 app=wiki-hub
+2026-12-30T08:36:40Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=KEY mfa=CERT host=WKSTN-SAFE-01 app=jira-app
+2026-12-30T08:37:12Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:37:50Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-01 app=git-internal
+2026-12-30T08:38:27Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=KEY mfa=CERT host=WKSTN-SAFE-01 app=wiki-hub
+2026-12-30T08:39:00Z host=WKSTN-SAFE-01 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:39:40Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-SAFE-01 app=git-internal
+2026-12-30T08:40:13Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:40:52Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-01 app=jira-app
+2026-12-30T08:41:30Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=KEY mfa=CERT host=WKSTN-SAFE-01 app=slack-sso
+2026-12-30T08:42:01Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-SAFE-01 app=vpn-office
+2026-12-30T08:42:40Z host=WKSTN-SAFE-01 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:43:12Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:43:51Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-01 app=ci-dashboard
+2026-12-30T08:44:29Z src_ip=10.12.4.11 user=r.iyer auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-SAFE-01 app=git-internal

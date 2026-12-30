@@ -1,0 +1,26 @@
+2026-12-30T08:30:00Z host=WKSTN-FP-08 user=m.das pid=1821 parent=explorer.exe proc=OUTLOOK.EXE signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:30:41Z host=WKSTN-FP-08 user=m.das pid=1841 parent=code.exe proc=git.exe signer=GitForWindows status=OK project=ledger-portal
+2026-12-30T08:31:15Z host=WKSTN-FP-08 user=m.das pid=1872 parent=explorer.exe proc=code.exe signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:31:53Z host=WKSTN-FP-08 user=m.das pid=1895 parent=services.exe proc=TiWorker.exe signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:32:26Z host=WKSTN-FP-08 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:33:03Z host=WKSTN-FP-08 user=m.das pid=1962 parent=explorer.exe proc=EXCEL.EXE signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:33:37Z host=WKSTN-FP-08 user=m.das pid=2011 parent=code.exe proc=python.exe signer=PythonSoftware status=OK project=ledger-portal
+2026-12-30T08:34:13Z host=WKSTN-FP-08 user=m.das pid=2027 parent=explorer.exe proc=code.exe signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:34:53Z host=WKSTN-FP-08 user=m.das pid=2060 parent=explorer.exe proc=code.exe signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:35:29Z host=WKSTN-FP-08 user=m.das pid=2104 parent=services.exe proc=TiWorker.exe signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:36:00Z host=WKSTN-FP-08 user=m.das pid=2124 parent=explorer.exe proc=msedge.exe signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:36:36Z host=WKSTN-FP-08 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:37:12Z host=WKSTN-FP-08 parent=SCCM_Agent.exe proc=certutil.exe signer=Microsoft args="-verify enterprise_root.cer"
+2026-12-30T08:37:50Z host=WKSTN-FP-08 user=m.das pid=2212 parent=services.exe proc=svchost.exe signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:38:25Z host=WKSTN-FP-08 user=m.das pid=2242 parent=explorer.exe proc=code.exe signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:39:04Z host=WKSTN-FP-08 user=m.das pid=2277 parent=explorer.exe proc=OUTLOOK.EXE signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:39:36Z host=WKSTN-FP-08 parent=helpdesk_script.ps1 proc=whoami.exe signer=Microsoft args="/user"
+2026-12-30T08:40:15Z host=WKSTN-FP-08 user=m.das pid=2332 parent=explorer.exe proc=WINWORD.EXE signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:40:50Z host=WKSTN-FP-08 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:41:24Z host=WKSTN-FP-08 user=m.das pid=2405 parent=services.exe proc=TiWorker.exe signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:42:05Z host=WKSTN-FP-08 user=m.das pid=2429 parent=services.exe proc=MsMpEng.exe signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:42:41Z host=WKSTN-FP-08 user=m.das pid=2455 parent=services.exe proc=svchost.exe signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:43:15Z host=WKSTN-FP-08 user=m.das pid=2499 parent=code.exe proc=python.exe signer=PythonSoftware status=OK project=ledger-portal
+2026-12-30T08:43:53Z host=WKSTN-FP-08 user=m.das pid=2519 parent=explorer.exe proc=EXCEL.EXE signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:44:27Z host=WKSTN-FP-08 user=m.das pid=2545 parent=explorer.exe proc=OneDrive.exe signer=Microsoft status=OK project=ledger-portal
+2026-12-30T08:45:02Z host=WKSTN-FP-08 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"

@@ -1,0 +1,26 @@
+2026-12-30T08:30:03Z src_ip=10.12.8.33 user=c.bose auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-FP-13 app=corp-portal
+2026-12-30T08:30:40Z src_ip=10.12.8.33 user=c.bose auth=SUCCESS method=KEY mfa=CERT host=WKSTN-FP-13 app=slack-sso
+2026-12-30T08:31:16Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:31:51Z host=WKSTN-FP-13 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:32:29Z src_ip=10.12.8.33 user=c.bose auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-FP-13 app=outlook-web
+2026-12-30T08:33:00Z src_ip=10.12.8.33 user=c.bose auth=SUCCESS method=KEY mfa=CERT host=WKSTN-FP-13 app=ci-dashboard
+2026-12-30T08:33:38Z src_ip=10.12.8.33 user=c.bose auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-13 app=slack-sso
+2026-12-30T08:34:12Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:34:51Z src_ip=10.12.8.33 user=c.bose auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-13 app=ci-dashboard
+2026-12-30T08:35:28Z host=WKSTN-FP-13 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:36:02Z src_ip=10.12.8.33 user=c.bose auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-13 app=ci-dashboard
+2026-12-30T08:36:36Z src_ip=49.207.18.33 user=c.bose auth=FAILURE reason=TYPO_PASSWORD host=VPN-GW-01 ticket=INC-4410
+2026-12-30T08:37:14Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:37:48Z src_ip=49.207.18.33 user=c.bose auth=SUCCESS reason=TRAVEL_ROAMING mfa=BIOMETRIC host=VPN-GW-01 travel_approved=true
+2026-12-30T08:38:28Z src_ip=10.12.8.33 user=c.bose auth=SUCCESS method=KEY mfa=CERT host=WKSTN-FP-13 app=ci-dashboard
+2026-12-30T08:39:01Z host=WKSTN-FP-13 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:39:40Z src_ip=10.12.8.33 user=c.bose auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-13 app=git-internal
+2026-12-30T08:40:14Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:40:50Z src_ip=10.12.8.33 user=c.bose auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-FP-13 app=slack-sso
+2026-12-30T08:41:25Z src_ip=10.12.8.33 user=c.bose auth=SUCCESS method=KEY mfa=CERT host=WKSTN-FP-13 app=slack-sso
+2026-12-30T08:42:01Z src_ip=10.12.8.33 user=c.bose auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-13 app=outlook-web
+2026-12-30T08:42:40Z host=WKSTN-FP-13 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:43:16Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:43:53Z src_ip=10.12.8.33 user=c.bose auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-13 app=git-internal
+2026-12-30T08:44:25Z src_ip=10.12.8.33 user=c.bose auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-13 app=git-internal
+2026-12-30T08:45:00Z src_ip=10.12.8.33 user=c.bose auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-13 app=corp-portal

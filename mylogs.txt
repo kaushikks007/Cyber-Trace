@@ -1,0 +1,6 @@
+Level	Date and Time	Source	Event ID	Task Category
+Warning	29-12-2026 15:05:18	Microsoft-Windows-DistributedCOM	10016	None	"The application-specific permission settings do not grant Local Activation permission for the COM Server application with CLSID 
+{1A62D23B-93C2-468A-B6B0-FFB2A23C1C0D}
+ and APPID 
+{39443F41-6503-4CB8-94E2-FA0304248372}
+ to the user Simba\kaushik SID (S-1-5-21-3693782979-2831669363-4006902206-1001) from address LocalHost (Using LRPC) running in the application container Unavailable SID (S-1-15-2-1274948214-1697044910-3699943599-4022471457-3590626385-1215249442-3863015277). This security permission can be modified using the Component Services administrative tool."

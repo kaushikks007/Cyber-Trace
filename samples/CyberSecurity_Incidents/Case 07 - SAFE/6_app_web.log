@@ -1,0 +1,25 @@
+2026-12-30T08:30:02Z ip=10.12.4.17 user=v.pillai method=GET path=/docs/index.html status=200 latency_ms=17 ua=Edge/131.0
+2026-12-30T08:30:36Z ip=10.12.4.17 user=v.pillai method=GET path=/projects/support-desk/overview status=200 latency_ms=43 ua=Edge/131.0
+2026-12-30T08:31:15Z ip=10.12.4.17 user=v.pillai method=GET path=/api/v1/notifications status=200 latency_ms=15 ua=Edge/131.0
+2026-12-30T08:31:48Z ip=10.12.4.17 user=v.pillai method=GET path=/favicon.ico status=200 latency_ms=9 ua=Edge/131.0
+2026-12-30T08:32:30Z ip=10.12.4.17 user=v.pillai method=GET path=/api/v1/notifications status=200 latency_ms=19 ua=Edge/131.0
+2026-12-30T08:33:03Z ip=10.12.4.17 user=v.pillai method=GET path=/api/v1/notifications status=200 latency_ms=34 ua=Edge/131.0
+2026-12-30T08:33:37Z ip=10.12.4.17 user=v.pillai method=GET path=/metrics status=200 latency_ms=26
+2026-12-30T08:34:12Z ip=10.12.4.17 user=v.pillai method=GET path=/favicon.ico status=200 latency_ms=27 ua=Edge/131.0
+2026-12-30T08:34:50Z ip=10.12.4.17 user=v.pillai method=GET path=/api/v1/tasks status=200 latency_ms=14 ua=Edge/131.0
+2026-12-30T08:35:27Z ip=10.12.4.17 user=v.pillai method=GET path=/projects/support-desk/overview status=200 latency_ms=34 ua=Edge/131.0
+2026-12-30T08:36:02Z ip=10.12.4.17 user=v.pillai method=GET path=/docs/index.html status=200 latency_ms=46 ua=Edge/131.0
+2026-12-30T08:36:40Z ip=10.12.4.17 user=v.pillai method=GET path=/projects/support-desk/overview status=200 latency_ms=39 ua=Edge/131.0
+2026-12-30T08:37:18Z ip=10.12.4.17 user=v.pillai method=GET path=/metrics status=200 latency_ms=4
+2026-12-30T08:37:53Z ip=10.12.4.17 user=v.pillai method=GET path=/api/v1/health status=200 latency_ms=31 msg="healthcheck ok"
+2026-12-30T08:38:30Z ip=10.12.4.17 user=v.pillai method=GET path=/static/styles.css status=304 latency_ms=18 ua=Edge/131.0
+2026-12-30T08:39:02Z ip=10.12.4.17 user=v.pillai method=GET path=/api/v1/tasks status=200 latency_ms=32 ua=Edge/131.0
+2026-12-30T08:39:39Z ip=10.12.4.17 user=v.pillai method=GET path=/healthz status=200 latency_ms=41
+2026-12-30T08:40:17Z ip=10.12.4.17 user=v.pillai method=GET path=/dashboard status=200 latency_ms=14 ua=Edge/131.0
+2026-12-30T08:40:52Z ip=10.12.4.17 user=v.pillai method=GET path=/static/styles.css status=304 latency_ms=26 ua=Edge/131.0
+2026-12-30T08:41:29Z ip=10.12.4.17 user=v.pillai method=GET path=/dashboard status=200 latency_ms=26 ua=Edge/131.0
+2026-12-30T08:42:06Z ip=10.12.4.17 user=v.pillai method=GET path=/docs/index.html status=200 latency_ms=26 ua=Edge/131.0
+2026-12-30T08:42:40Z ip=10.12.4.17 user=v.pillai method=GET path=/api/v1/profile status=200 latency_ms=13 ua=Edge/131.0
+2026-12-30T08:43:16Z ip=10.12.4.17 user=v.pillai method=GET path=/dashboard status=200 latency_ms=44 ua=Edge/131.0
+2026-12-30T08:43:51Z ip=10.12.4.17 user=v.pillai method=GET path=/static/app.js status=200 latency_ms=36 ua=Edge/131.0
+2026-12-30T08:44:26Z ip=10.12.4.17 user=v.pillai method=GET path=/docs/index.html status=200 latency_ms=11 ua=Edge/131.0

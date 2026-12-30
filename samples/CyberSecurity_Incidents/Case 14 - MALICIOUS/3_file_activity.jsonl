@@ -1,0 +1,28 @@
+{"ts": "2026-12-30T03:00:00Z", "host": "SRV-BKP-01", "user": "svc_backup", "action": "READ", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 83436, "level": "INFO"}
+{"ts": "2026-12-30T03:00:40Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "CREATE", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 26601, "level": "INFO"}
+{"ts": "2026-12-30T03:01:17Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "CREATE", "path": "C:\\Projects\\erp-core\\src\\app.py", "bytes": 32274, "level": "INFO"}
+{"ts": "2026-12-30T03:01:53Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "CREATE", "path": "C:\\Users\\j.patel\\Documents\\weekly_plan.xlsx", "bytes": 108199, "level": "INFO"}
+{"ts": "2026-12-30T03:02:28Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "STAT", "path": "D:\\Shares\\team\\meeting_summary.txt", "bytes": 74712, "level": "INFO"}
+{"ts": "2026-12-30T03:03:04Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "CREATE", "path": "C:\\Projects\\erp-core\\src\\app.py", "bytes": 143442, "level": "INFO"}
+{"ts": "2026-12-30T03:03:36Z", "host": "SRV-BKP-01", "user": "svc_backup", "action": "READ", "path": "C:\\Users\\j.patel\\Documents\\sprint_notes.docx", "bytes": 103417, "level": "INFO"}
+{"ts": "2026-12-30T03:04:14Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "READ", "path": "C:\\Projects\\erp-core\\tests\\unit_test.py", "bytes": 216662, "level": "INFO"}
+{"ts": "2026-12-30T03:04:50Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "MODIFY", "path": "C:\\Users\\j.patel\\Documents\\sprint_notes.docx", "bytes": 174333, "level": "INFO"}
+{"ts": "2026-12-30T03:05:29Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "READ", "path": "C:\\Projects\\erp-core\\README.md", "bytes": 226261, "level": "INFO"}
+{"ts": "2026-12-30T03:06:04Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "CREATE", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 56103, "level": "INFO"}
+{"ts": "2026-12-30T03:06:36Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "MODIFY", "path": "C:\\Projects\\erp-core\\README.md", "bytes": 57555, "level": "INFO"}
+{"ts": "2026-12-30T03:07:12Z", "host": "WIN-SRV-14", "user": "admin", "action": "READ_AUDIT", "path": "\\\\filesrv\\finance\\q4_summary.xlsx", "bytes": 62400}
+{"ts": "2026-12-30T03:07:48Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "CREATE", "path": "C:\\Projects\\erp-core\\src\\index.js", "bytes": 157499, "level": "INFO"}
+{"ts": "2026-12-30T03:08:25Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "READ", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 146050, "level": "INFO"}
+{"ts": "2026-12-30T03:09:02Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "READ", "path": "D:\\Shares\\team\\meeting_summary.txt", "bytes": 13859, "level": "INFO"}
+{"ts": "2026-12-30T03:09:40Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "STAT", "path": "C:\\Projects\\erp-core\\src\\app.py", "bytes": 27237, "level": "INFO"}
+{"ts": "2026-12-30T03:10:17Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "STAT", "path": "C:\\Projects\\erp-core\\tests\\unit_test.py", "bytes": 227854, "level": "INFO"}
+{"ts": "2026-12-30T03:10:50Z", "host": "SRV-BKP-01", "user": "svc_backup", "action": "READ", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 53830, "level": "INFO"}
+{"ts": "2026-12-30T03:11:24Z", "host": "WIN-SRV-14", "user": "admin", "action": "ENCRYPT_WRITE", "path": "C:\\Shares\\payroll.xlsx.locked", "bytes": 914200}
+{"ts": "2026-12-30T03:12:00Z", "host": "WIN-SRV-14", "user": "admin", "action": "CREATE", "path": "C:\\Shares\\RESTORE_FILES_README.txt", "bytes": 840}
+{"ts": "2026-12-30T03:12:38Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "READ", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 100209, "level": "INFO"}
+{"ts": "2026-12-30T03:13:15Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "MODIFY", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 92542, "level": "INFO"}
+{"ts": "2026-12-30T03:13:52Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "MODIFY", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 132818, "level": "INFO"}
+{"ts": "2026-12-30T03:14:24Z", "host": "SRV-BKP-01", "user": "svc_backup", "action": "READ", "path": "C:\\Projects\\erp-core\\tests\\unit_test.py", "bytes": 189166, "level": "INFO"}
+{"ts": "2026-12-30T03:15:02Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "STAT", "path": "C:\\Projects\\erp-core\\tests\\unit_test.py", "bytes": 83230, "level": "INFO"}
+{"ts": "2026-12-30T03:15:40Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "READ", "path": "C:\\Projects\\erp-core\\README.md", "bytes": 158440, "level": "INFO"}
+{"ts": "2026-12-30T03:16:15Z", "host": "WIN-SRV-14", "user": "j.patel", "action": "MODIFY", "path": "C:\\Users\\j.patel\\Documents\\sprint_notes.docx", "bytes": 221382, "level": "INFO"}

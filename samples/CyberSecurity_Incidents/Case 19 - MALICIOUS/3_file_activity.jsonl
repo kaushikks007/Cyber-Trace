@@ -1,0 +1,28 @@
+{"ts": "2026-12-30T03:00:00Z", "host": "SRV-BKP-01", "user": "svc_backup", "action": "READ", "path": "C:\\Projects\\ci-runner\\tests\\unit_test.py", "bytes": 215960, "level": "INFO"}
+{"ts": "2026-12-30T03:00:37Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "STAT", "path": "D:\\Shares\\team\\meeting_summary.txt", "bytes": 57411, "level": "INFO"}
+{"ts": "2026-12-30T03:01:16Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "READ", "path": "C:\\Users\\j.patel\\Documents\\weekly_plan.xlsx", "bytes": 186182, "level": "INFO"}
+{"ts": "2026-12-30T03:01:52Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "READ", "path": "C:\\Projects\\ci-runner\\src\\index.js", "bytes": 144460, "level": "INFO"}
+{"ts": "2026-12-30T03:02:24Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "MODIFY", "path": "C:\\Users\\j.patel\\Documents\\sprint_notes.docx", "bytes": 83514, "level": "INFO"}
+{"ts": "2026-12-30T03:03:02Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "CREATE", "path": "C:\\Users\\j.patel\\Documents\\sprint_notes.docx", "bytes": 193891, "level": "INFO"}
+{"ts": "2026-12-30T03:03:37Z", "host": "SRV-BKP-01", "user": "svc_backup", "action": "READ", "path": "D:\\Shares\\team\\meeting_summary.txt", "bytes": 4082, "level": "INFO"}
+{"ts": "2026-12-30T03:04:16Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "MODIFY", "path": "C:\\Projects\\ci-runner\\src\\index.js", "bytes": 146877, "level": "INFO"}
+{"ts": "2026-12-30T03:04:50Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "MODIFY", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 213080, "level": "INFO"}
+{"ts": "2026-12-30T03:05:26Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "STAT", "path": "C:\\Projects\\ci-runner\\src\\index.js", "bytes": 189384, "level": "INFO"}
+{"ts": "2026-12-30T03:06:00Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "STAT", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 200636, "level": "INFO"}
+{"ts": "2026-12-30T03:06:41Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "CREATE", "path": "C:\\Users\\j.patel\\Documents\\weekly_plan.xlsx", "bytes": 79349, "level": "INFO"}
+{"ts": "2026-12-30T03:07:12Z", "host": "WIN-SRV-19", "user": "build_bot", "action": "READ_AUDIT", "path": "\\\\filesrv\\finance\\q4_summary.xlsx", "bytes": 62400}
+{"ts": "2026-12-30T03:07:53Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "STAT", "path": "D:\\Shares\\team\\meeting_summary.txt", "bytes": 6180, "level": "INFO"}
+{"ts": "2026-12-30T03:08:29Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "STAT", "path": "D:\\Shares\\team\\meeting_summary.txt", "bytes": 230505, "level": "INFO"}
+{"ts": "2026-12-30T03:09:04Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "STAT", "path": "C:\\Projects\\ci-runner\\README.md", "bytes": 237531, "level": "INFO"}
+{"ts": "2026-12-30T03:09:38Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "MODIFY", "path": "D:\\Shares\\team\\meeting_summary.txt", "bytes": 90406, "level": "INFO"}
+{"ts": "2026-12-30T03:10:13Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "STAT", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 139077, "level": "INFO"}
+{"ts": "2026-12-30T03:10:48Z", "host": "SRV-BKP-01", "user": "svc_backup", "action": "READ", "path": "C:\\Projects\\ci-runner\\src\\app.py", "bytes": 65697, "level": "INFO"}
+{"ts": "2026-12-30T03:11:24Z", "host": "WIN-SRV-19", "user": "build_bot", "action": "ENCRYPT_WRITE", "path": "C:\\Shares\\payroll.xlsx.locked", "bytes": 914200}
+{"ts": "2026-12-30T03:12:00Z", "host": "WIN-SRV-19", "user": "build_bot", "action": "CREATE", "path": "C:\\Shares\\RESTORE_FILES_README.txt", "bytes": 840}
+{"ts": "2026-12-30T03:12:40Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "CREATE", "path": "C:\\Users\\j.patel\\Documents\\sprint_notes.docx", "bytes": 38602, "level": "INFO"}
+{"ts": "2026-12-30T03:13:13Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "STAT", "path": "C:\\Projects\\ci-runner\\src\\app.py", "bytes": 214803, "level": "INFO"}
+{"ts": "2026-12-30T03:13:52Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "READ", "path": "C:\\Projects\\ci-runner\\src\\app.py", "bytes": 88678, "level": "INFO"}
+{"ts": "2026-12-30T03:14:27Z", "host": "SRV-BKP-01", "user": "svc_backup", "action": "READ", "path": "D:\\Shares\\team\\meeting_summary.txt", "bytes": 69579, "level": "INFO"}
+{"ts": "2026-12-30T03:15:04Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "STAT", "path": "C:\\Users\\j.patel\\Documents\\sprint_notes.docx", "bytes": 58169, "level": "INFO"}
+{"ts": "2026-12-30T03:15:40Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "CREATE", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 79604, "level": "INFO"}
+{"ts": "2026-12-30T03:16:15Z", "host": "WIN-SRV-19", "user": "j.patel", "action": "STAT", "path": "C:\\Users\\j.patel\\Documents\\weekly_plan.xlsx", "bytes": 81397, "level": "INFO"}

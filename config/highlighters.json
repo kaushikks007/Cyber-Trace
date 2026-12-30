@@ -1,0 +1,112 @@
+[
+  {
+    "id": "rule-err",
+    "name": "Error Severity",
+    "pattern": "\\b(ERROR|FATAL|CRITICAL|EXCEPTION|TRACEBACK)\\b",
+    "case_sensitive": false,
+    "enabled": true,
+    "color": "#ff6b6b",
+    "background": "rgba(255,107,107,0.14)",
+    "bold": true,
+    "whole_line": false
+  },
+  {
+    "id": "rule-warn",
+    "name": "Warning Severity",
+    "pattern": "\\b(WARN|WARNING|DEPRECATED)\\b",
+    "case_sensitive": false,
+    "enabled": true,
+    "color": "#f59e0b",
+    "background": "rgba(245,158,11,0.12)",
+    "bold": true,
+    "whole_line": false
+  },
+  {
+    "id": "rule-info",
+    "name": "Info Severity",
+    "pattern": "\\b(INFO|NOTICE)\\b",
+    "case_sensitive": false,
+    "enabled": true,
+    "color": "#38bdf8",
+    "background": "",
+    "bold": false,
+    "whole_line": false
+  },
+  {
+    "id": "rule-debug",
+    "name": "Debug / Trace",
+    "pattern": "\\b(DEBUG|TRACE)\\b",
+    "case_sensitive": false,
+    "enabled": true,
+    "color": "#94a3b8",
+    "background": "",
+    "bold": false,
+    "whole_line": false
+  },
+  {
+    "id": "rule-timestamp",
+    "name": "ISO Timestamps",
+    "pattern": "\\b\\d{4}-\\d{2}-\\d{2}[T ]\\d{2}:\\d{2}:\\d{2}(?:\\.\\d+)?(?:Z|[+-]\\d{2}:?\\d{2})?\\b",
+    "case_sensitive": false,
+    "enabled": true,
+    "color": "#a78bfa",
+    "background": "",
+    "bold": false,
+    "whole_line": false
+  },
+  {
+    "id": "rule-ip",
+    "name": "IPv4 Addresses",
+    "pattern": "\\b(?:\\d{1,3}\\.){3}\\d{1,3}\\b",
+    "case_sensitive": false,
+    "enabled": true,
+    "color": "#34d399",
+    "background": "",
+    "bold": false,
+    "whole_line": false
+  },
+  {
+    "id": "rule-http-5xx",
+    "name": "HTTP 5xx Status",
+    "pattern": "(?:status[=:]\\s*|\\s)5\\d{2}\\b",
+    "case_sensitive": false,
+    "enabled": true,
+    "color": "#f87171",
+    "background": "",
+    "bold": true,
+    "whole_line": false
+  },
+  {
+    "id": "rule-http-4xx",
+    "name": "HTTP 4xx Status",
+    "pattern": "(?:status[=:]\\s*|\\s)4\\d{2}\\b",
+    "case_sensitive": false,
+    "enabled": true,
+    "color": "#fbbf24",
+    "background": "",
+    "bold": false,
+    "whole_line": false
+  },
+  {
+    "id": "rule-http-2xx",
+    "name": "HTTP 2xx Status",
+    "pattern": "(?:status[=:]\\s*|\\s)2\\d{2}\\b",
+    "case_sensitive": false,
+    "enabled": true,
+    "color": "#4ade80",
+    "background": "",
+    "bold": false,
+    "whole_line": false
+  },
+  {
+    "id": "rule-json-key",
+    "name": "JSON Keys",
+    "pattern": "\"[A-Za-z_][A-Za-z0-9_-]*\"(?=\\s*:)",
+    "case_sensitive": false,
+    "enabled": true,
+    "color": "#7dd3fc",
+    "background": "",
+    "bold": false,
+    "whole_line": false
+  }
+]

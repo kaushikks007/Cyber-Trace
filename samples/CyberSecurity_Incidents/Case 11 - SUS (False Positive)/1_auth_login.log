@@ -1,0 +1,26 @@
+2026-12-30T08:30:01Z src_ip=10.12.8.31 user=n.kulkarni auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-11 app=wiki-hub
+2026-12-30T08:30:41Z src_ip=10.12.8.31 user=n.kulkarni auth=SUCCESS method=KEY mfa=CERT host=WKSTN-FP-11 app=corp-portal
+2026-12-30T08:31:14Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:31:48Z host=WKSTN-FP-11 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:32:25Z src_ip=10.12.8.31 user=n.kulkarni auth=SUCCESS method=KEY mfa=CERT host=WKSTN-FP-11 app=git-internal
+2026-12-30T08:33:01Z src_ip=10.12.8.31 user=n.kulkarni auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-11 app=corp-portal
+2026-12-30T08:33:40Z src_ip=10.12.8.31 user=n.kulkarni auth=SUCCESS method=KEY mfa=CERT host=WKSTN-FP-11 app=slack-sso
+2026-12-30T08:34:15Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:34:53Z src_ip=10.12.8.31 user=n.kulkarni auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-11 app=corp-portal
+2026-12-30T08:35:26Z host=WKSTN-FP-11 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:36:01Z src_ip=10.12.8.31 user=n.kulkarni auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-FP-11 app=outlook-web
+2026-12-30T08:36:36Z src_ip=49.207.18.31 user=n.kulkarni auth=FAILURE reason=TYPO_PASSWORD host=VPN-GW-01 ticket=INC-4410
+2026-12-30T08:37:16Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:37:48Z src_ip=49.207.18.31 user=n.kulkarni auth=SUCCESS reason=TRAVEL_ROAMING mfa=BIOMETRIC host=VPN-GW-01 travel_approved=true
+2026-12-30T08:38:25Z src_ip=10.12.8.31 user=n.kulkarni auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-11 app=outlook-web
+2026-12-30T08:39:04Z host=WKSTN-FP-11 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:39:40Z src_ip=10.12.8.31 user=n.kulkarni auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-11 app=outlook-web
+2026-12-30T08:40:16Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:40:52Z src_ip=10.12.8.31 user=n.kulkarni auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-11 app=git-internal
+2026-12-30T08:41:27Z src_ip=10.12.8.31 user=n.kulkarni auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-11 app=slack-sso
+2026-12-30T08:42:05Z src_ip=10.12.8.31 user=n.kulkarni auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-FP-11 app=ci-dashboard
+2026-12-30T08:42:41Z host=WKSTN-FP-11 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:43:15Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:43:52Z src_ip=10.12.8.31 user=n.kulkarni auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-FP-11 app=git-internal
+2026-12-30T08:44:29Z src_ip=10.12.8.31 user=n.kulkarni auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-11 app=slack-sso
+2026-12-30T08:45:01Z src_ip=10.12.8.31 user=n.kulkarni auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-11 app=ci-dashboard

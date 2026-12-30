@@ -1,0 +1,28 @@
+2026-12-30T03:00:02Z ip=10.12.4.48 user=j.patel method=GET path=/docs/index.html status=200 latency_ms=5
+2026-12-30T03:00:38Z ip=10.12.4.48 user=j.patel method=GET path=/metrics status=200 latency_ms=33
+2026-12-30T03:01:15Z ip=10.12.4.48 user=j.patel method=GET path=/api/v1/notifications status=200 latency_ms=15
+2026-12-30T03:01:49Z ip=10.12.4.48 user=j.patel method=GET path=/static/styles.css status=200 latency_ms=12
+2026-12-30T03:02:27Z ip=10.12.4.48 user=j.patel method=GET path=/static/app.js status=304 latency_ms=23
+2026-12-30T03:03:02Z ip=10.12.4.48 user=j.patel method=GET path=/static/styles.css status=200 latency_ms=13
+2026-12-30T03:03:40Z ip=10.12.4.48 user=j.patel method=GET path=/api/v1/notifications status=200 latency_ms=34
+2026-12-30T03:04:17Z ip=10.12.4.48 user=j.patel method=GET path=/static/app.js status=200 latency_ms=35
+2026-12-30T03:04:48Z ip=10.12.9.50 method=GET path=/admin/ status=403 ua=QualysGuard-Internal/5.2
+2026-12-30T03:05:26Z ip=10.12.4.48 user=j.patel method=GET path=/dashboard status=200 latency_ms=42
+2026-12-30T03:06:01Z ip=10.12.4.48 user=j.patel method=GET path=/docs/index.html status=200 latency_ms=23
+2026-12-30T03:06:40Z ip=10.12.4.48 user=j.patel method=GET path=/healthz status=200 latency_ms=25
+2026-12-30T03:07:16Z ip=10.12.4.48 user=j.patel method=GET path=/static/styles.css status=304 latency_ms=30
+2026-12-30T03:07:48Z ip=185.220.101.44 method=POST path=/api/upload file=cmd_handler.php status=200
+2026-12-30T03:08:24Z ip=185.220.101.44 method=GET path=/uploads/cmd_handler.php status=200
+2026-12-30T03:09:04Z ip=10.12.4.48 user=j.patel method=GET path=/healthz status=200 latency_ms=20
+2026-12-30T03:09:38Z ip=10.12.4.48 user=j.patel method=GET path=/healthz status=200 latency_ms=24
+2026-12-30T03:10:15Z ip=10.12.4.48 user=j.patel method=GET path=/static/app.js status=200 latency_ms=18
+2026-12-30T03:10:48Z ip=10.12.4.48 user=j.patel method=GET path=/metrics status=200 latency_ms=39
+2026-12-30T03:11:24Z ip=10.12.4.48 user=j.patel method=GET path=/docs/index.html status=200 latency_ms=44
+2026-12-30T03:12:04Z ip=10.12.4.48 user=j.patel method=GET path=/projects/siem-bridge/overview status=200 latency_ms=9
+2026-12-30T03:12:37Z ip=10.12.4.48 user=j.patel method=GET path=/api/v1/health status=200 latency_ms=19 msg="healthcheck ok"
+2026-12-30T03:13:12Z ip=10.12.4.48 user=j.patel method=GET path=/metrics status=200 latency_ms=13
+2026-12-30T03:13:51Z ip=10.12.4.48 user=j.patel method=GET path=/static/app.js status=200 latency_ms=8
+2026-12-30T03:14:26Z ip=10.12.4.48 user=j.patel method=GET path=/api/v1/health status=200 latency_ms=33 msg="healthcheck ok"
+2026-12-30T03:15:03Z ip=10.12.4.48 user=j.patel method=GET path=/healthz status=200 latency_ms=6
+2026-12-30T03:15:40Z ip=10.12.4.48 user=j.patel method=GET path=/static/app.js status=304 latency_ms=11
+2026-12-30T03:16:13Z ip=10.12.4.48 user=j.patel method=GET path=/dashboard status=200 latency_ms=42

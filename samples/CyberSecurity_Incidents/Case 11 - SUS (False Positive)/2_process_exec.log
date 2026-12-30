@@ -1,0 +1,26 @@
+2026-12-30T08:30:03Z host=WKSTN-FP-11 user=n.kulkarni pid=1820 parent=explorer.exe proc=OneDrive.exe signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:30:39Z host=WKSTN-FP-11 user=n.kulkarni pid=1833 parent=explorer.exe proc=OneDrive.exe signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:31:13Z host=WKSTN-FP-11 user=n.kulkarni pid=1885 parent=services.exe proc=TiWorker.exe signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:31:49Z host=WKSTN-FP-11 user=n.kulkarni pid=1911 parent=explorer.exe proc=WINWORD.EXE signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:32:24Z host=WKSTN-FP-11 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:33:02Z host=WKSTN-FP-11 user=n.kulkarni pid=1973 parent=explorer.exe proc=msedge.exe signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:33:39Z host=WKSTN-FP-11 user=n.kulkarni pid=2011 parent=services.exe proc=SearchIndexer.exe signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:34:13Z host=WKSTN-FP-11 user=n.kulkarni pid=2038 parent=explorer.exe proc=OneDrive.exe signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:34:52Z host=WKSTN-FP-11 user=n.kulkarni pid=2050 parent=explorer.exe proc=OUTLOOK.EXE signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:35:25Z host=WKSTN-FP-11 user=n.kulkarni pid=2096 parent=explorer.exe proc=OneDrive.exe signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:36:05Z host=WKSTN-FP-11 user=n.kulkarni pid=2124 parent=explorer.exe proc=OneDrive.exe signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:36:36Z host=WKSTN-FP-11 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:37:12Z host=WKSTN-FP-11 parent=SCCM_Agent.exe proc=certutil.exe signer=Microsoft args="-verify enterprise_root.cer"
+2026-12-30T08:37:48Z host=WKSTN-FP-11 user=n.kulkarni pid=2222 parent=code.exe proc=git.exe signer=GitForWindows status=OK project=billing-ui
+2026-12-30T08:38:29Z host=WKSTN-FP-11 user=n.kulkarni pid=2254 parent=explorer.exe proc=WINWORD.EXE signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:39:03Z host=WKSTN-FP-11 user=n.kulkarni pid=2275 parent=services.exe proc=svchost.exe signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:39:36Z host=WKSTN-FP-11 parent=helpdesk_script.ps1 proc=whoami.exe signer=Microsoft args="/user"
+2026-12-30T08:40:15Z host=WKSTN-FP-11 user=n.kulkarni pid=2328 parent=services.exe proc=SearchIndexer.exe signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:40:52Z host=WKSTN-FP-11 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:41:29Z host=WKSTN-FP-11 user=n.kulkarni pid=2398 parent=explorer.exe proc=code.exe signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:42:01Z host=WKSTN-FP-11 user=n.kulkarni pid=2445 parent=explorer.exe proc=Teams.exe signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:42:40Z host=WKSTN-FP-11 user=n.kulkarni pid=2466 parent=services.exe proc=MsMpEng.exe signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:43:16Z host=WKSTN-FP-11 user=n.kulkarni pid=2496 parent=explorer.exe proc=EXCEL.EXE signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:43:53Z host=WKSTN-FP-11 user=n.kulkarni pid=2519 parent=services.exe proc=MsMpEng.exe signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:44:27Z host=WKSTN-FP-11 user=n.kulkarni pid=2563 parent=explorer.exe proc=OneDrive.exe signer=Microsoft status=OK project=billing-ui
+2026-12-30T08:45:00Z host=WKSTN-FP-11 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"

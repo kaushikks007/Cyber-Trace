@@ -1,0 +1,26 @@
+2026-12-30T08:30:03Z src_ip=10.12.8.28 user=m.das auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-08 app=outlook-web
+2026-12-30T08:30:41Z src_ip=10.12.8.28 user=m.das auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-08 app=corp-portal
+2026-12-30T08:31:15Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:31:51Z host=WKSTN-FP-08 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:32:26Z src_ip=10.12.8.28 user=m.das auth=SUCCESS method=KEY mfa=CERT host=WKSTN-FP-08 app=git-internal
+2026-12-30T08:33:01Z src_ip=10.12.8.28 user=m.das auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-FP-08 app=git-internal
+2026-12-30T08:33:40Z src_ip=10.12.8.28 user=m.das auth=SUCCESS method=KEY mfa=CERT host=WKSTN-FP-08 app=outlook-web
+2026-12-30T08:34:13Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:34:51Z src_ip=10.12.8.28 user=m.das auth=SUCCESS method=KEY mfa=CERT host=WKSTN-FP-08 app=git-internal
+2026-12-30T08:35:25Z host=WKSTN-FP-08 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:36:03Z src_ip=10.12.8.28 user=m.das auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-08 app=ci-dashboard
+2026-12-30T08:36:36Z src_ip=49.207.18.28 user=m.das auth=FAILURE reason=TYPO_PASSWORD host=VPN-GW-01 ticket=INC-4410
+2026-12-30T08:37:17Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:37:48Z src_ip=49.207.18.28 user=m.das auth=SUCCESS reason=TRAVEL_ROAMING mfa=BIOMETRIC host=VPN-GW-01 travel_approved=true
+2026-12-30T08:38:27Z src_ip=10.12.8.28 user=m.das auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-08 app=wiki-hub
+2026-12-30T08:39:04Z host=WKSTN-FP-08 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:39:38Z src_ip=10.12.8.28 user=m.das auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-08 app=git-internal
+2026-12-30T08:40:12Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:40:53Z src_ip=10.12.8.28 user=m.das auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-FP-08 app=outlook-web
+2026-12-30T08:41:27Z src_ip=10.12.8.28 user=m.das auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-08 app=corp-portal
+2026-12-30T08:42:02Z src_ip=10.12.8.28 user=m.das auth=SUCCESS method=KEY mfa=CERT host=WKSTN-FP-08 app=outlook-web
+2026-12-30T08:42:36Z host=WKSTN-FP-08 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:43:17Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:43:50Z src_ip=10.12.8.28 user=m.das auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-08 app=corp-portal
+2026-12-30T08:44:27Z src_ip=10.12.8.28 user=m.das auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-FP-08 app=corp-portal
+2026-12-30T08:45:01Z src_ip=10.12.8.28 user=m.das auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-08 app=corp-portal

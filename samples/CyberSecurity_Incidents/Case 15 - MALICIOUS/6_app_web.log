@@ -1,0 +1,28 @@
+2026-12-30T03:00:03Z ip=10.12.4.45 user=j.patel method=GET path=/projects/deploy-api/overview status=200 latency_ms=37
+2026-12-30T03:00:38Z ip=10.12.4.45 user=j.patel method=GET path=/api/v1/profile status=200 latency_ms=10
+2026-12-30T03:01:16Z ip=10.12.4.45 user=j.patel method=GET path=/static/app.js status=304 latency_ms=14
+2026-12-30T03:01:53Z ip=10.12.4.45 user=j.patel method=GET path=/api/v1/profile status=200 latency_ms=37
+2026-12-30T03:02:29Z ip=10.12.4.45 user=j.patel method=GET path=/api/v1/health status=200 latency_ms=32 msg="healthcheck ok"
+2026-12-30T03:03:02Z ip=10.12.4.45 user=j.patel method=GET path=/healthz status=200 latency_ms=28
+2026-12-30T03:03:40Z ip=10.12.4.45 user=j.patel method=GET path=/static/styles.css status=304 latency_ms=34
+2026-12-30T03:04:15Z ip=10.12.4.45 user=j.patel method=GET path=/api/v1/health status=200 latency_ms=32 msg="healthcheck ok"
+2026-12-30T03:04:48Z ip=10.12.9.50 method=GET path=/admin/ status=403 ua=QualysGuard-Internal/5.2
+2026-12-30T03:05:24Z ip=10.12.4.45 user=j.patel method=GET path=/docs/index.html status=200 latency_ms=42
+2026-12-30T03:06:02Z ip=10.12.4.45 user=j.patel method=GET path=/api/v1/health status=200 latency_ms=6 msg="healthcheck ok"
+2026-12-30T03:06:38Z ip=10.12.4.45 user=j.patel method=GET path=/metrics status=200 latency_ms=20
+2026-12-30T03:07:14Z ip=10.12.4.45 user=j.patel method=GET path=/healthz status=200 latency_ms=30
+2026-12-30T03:07:48Z ip=185.220.101.44 method=POST path=/api/upload file=cmd_handler.php status=200
+2026-12-30T03:08:24Z ip=185.220.101.44 method=GET path=/uploads/cmd_handler.php status=200
+2026-12-30T03:09:03Z ip=10.12.4.45 user=j.patel method=GET path=/metrics status=200 latency_ms=21
+2026-12-30T03:09:36Z ip=10.12.4.45 user=j.patel method=GET path=/api/v1/health status=200 latency_ms=31 msg="healthcheck ok"
+2026-12-30T03:10:15Z ip=10.12.4.45 user=j.patel method=GET path=/api/v1/profile status=200 latency_ms=21
+2026-12-30T03:10:51Z ip=10.12.4.45 user=j.patel method=GET path=/api/v1/notifications status=200 latency_ms=45
+2026-12-30T03:11:25Z ip=10.12.4.45 user=j.patel method=GET path=/healthz status=200 latency_ms=23
+2026-12-30T03:12:03Z ip=10.12.4.45 user=j.patel method=GET path=/docs/index.html status=200 latency_ms=14
+2026-12-30T03:12:36Z ip=10.12.4.45 user=j.patel method=GET path=/docs/index.html status=200 latency_ms=9
+2026-12-30T03:13:17Z ip=10.12.4.45 user=j.patel method=GET path=/static/styles.css status=304 latency_ms=39
+2026-12-30T03:13:50Z ip=10.12.4.45 user=j.patel method=GET path=/projects/deploy-api/overview status=200 latency_ms=45
+2026-12-30T03:14:29Z ip=10.12.4.45 user=j.patel method=GET path=/projects/deploy-api/overview status=200 latency_ms=36
+2026-12-30T03:15:05Z ip=10.12.4.45 user=j.patel method=GET path=/docs/index.html status=200 latency_ms=3
+2026-12-30T03:15:40Z ip=10.12.4.45 user=j.patel method=GET path=/static/styles.css status=304 latency_ms=5
+2026-12-30T03:16:15Z ip=10.12.4.45 user=j.patel method=GET path=/docs/index.html status=200 latency_ms=40

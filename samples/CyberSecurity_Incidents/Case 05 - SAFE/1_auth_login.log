@@ -1,0 +1,25 @@
+2026-12-30T08:30:04Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-05 app=jira-app
+2026-12-30T08:30:38Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-05 app=outlook-web
+2026-12-30T08:31:16Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:31:53Z host=WKSTN-SAFE-05 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:32:24Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-SAFE-05 app=vpn-office
+2026-12-30T08:33:06Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=KEY mfa=CERT host=WKSTN-SAFE-05 app=ci-dashboard
+2026-12-30T08:33:41Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-SAFE-05 app=corp-portal
+2026-12-30T08:34:17Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:34:54Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-05 app=outlook-web
+2026-12-30T08:35:24Z host=WKSTN-SAFE-05 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:36:00Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=KEY mfa=CERT host=WKSTN-SAFE-05 app=vpn-office
+2026-12-30T08:36:36Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=KEY mfa=CERT host=WKSTN-SAFE-05 app=slack-sso
+2026-12-30T08:37:14Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:37:49Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-05 app=vpn-office
+2026-12-30T08:38:30Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-05 app=ci-dashboard
+2026-12-30T08:39:05Z host=WKSTN-SAFE-05 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:39:42Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-05 app=outlook-web
+2026-12-30T08:40:17Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:40:51Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=KEY mfa=CERT host=WKSTN-SAFE-05 app=outlook-web
+2026-12-30T08:41:27Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-05 app=vpn-office
+2026-12-30T08:42:04Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=KEY mfa=CERT host=WKSTN-SAFE-05 app=outlook-web
+2026-12-30T08:42:36Z host=WKSTN-SAFE-05 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:43:18Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:43:52Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-05 app=ci-dashboard
+2026-12-30T08:44:28Z src_ip=10.12.4.15 user=s.nair auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-05 app=outlook-web

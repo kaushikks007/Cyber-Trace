@@ -1,0 +1,25 @@
+2026-12-30T08:30:02Z ip=10.12.4.14 user=d.rao method=GET path=/api/v1/tasks status=200 latency_ms=11 ua=Edge/131.0
+2026-12-30T08:30:39Z ip=10.12.4.14 user=d.rao method=GET path=/dashboard status=200 latency_ms=15 ua=Edge/131.0
+2026-12-30T08:31:15Z ip=10.12.4.14 user=d.rao method=GET path=/docs/index.html status=200 latency_ms=5 ua=Edge/131.0
+2026-12-30T08:31:54Z ip=10.12.4.14 user=d.rao method=GET path=/favicon.ico status=200 latency_ms=15 ua=Edge/131.0
+2026-12-30T08:32:24Z ip=10.12.4.14 user=d.rao method=GET path=/favicon.ico status=200 latency_ms=31 ua=Edge/131.0
+2026-12-30T08:33:03Z ip=10.12.4.14 user=d.rao method=GET path=/docs/index.html status=200 latency_ms=9 ua=Edge/131.0
+2026-12-30T08:33:36Z ip=10.12.4.14 user=d.rao method=GET path=/dashboard status=200 latency_ms=4 ua=Edge/131.0
+2026-12-30T08:34:15Z ip=10.12.4.14 user=d.rao method=GET path=/docs/index.html status=200 latency_ms=37 ua=Edge/131.0
+2026-12-30T08:34:52Z ip=10.12.4.14 user=d.rao method=GET path=/api/v1/notifications status=200 latency_ms=16 ua=Edge/131.0
+2026-12-30T08:35:29Z ip=10.12.4.14 user=d.rao method=GET path=/static/app.js status=200 latency_ms=30 ua=Edge/131.0
+2026-12-30T08:36:00Z ip=10.12.4.14 user=d.rao method=GET path=/api/v1/notifications status=200 latency_ms=24 ua=Edge/131.0
+2026-12-30T08:36:40Z ip=10.12.4.14 user=d.rao method=GET path=/projects/docs-service/overview status=200 latency_ms=38 ua=Edge/131.0
+2026-12-30T08:37:18Z ip=10.12.4.14 user=d.rao method=GET path=/projects/docs-service/overview status=200 latency_ms=20 ua=Edge/131.0
+2026-12-30T08:37:53Z ip=10.12.4.14 user=d.rao method=GET path=/api/v1/health status=200 latency_ms=7 msg="healthcheck ok"
+2026-12-30T08:38:28Z ip=10.12.4.14 user=d.rao method=GET path=/api/v1/profile status=200 latency_ms=7 ua=Edge/131.0
+2026-12-30T08:39:05Z ip=10.12.4.14 user=d.rao method=GET path=/favicon.ico status=200 latency_ms=29 ua=Edge/131.0
+2026-12-30T08:39:40Z ip=10.12.4.14 user=d.rao method=GET path=/metrics status=200 latency_ms=28
+2026-12-30T08:40:18Z ip=10.12.4.14 user=d.rao method=GET path=/static/app.js status=200 latency_ms=8 ua=Edge/131.0
+2026-12-30T08:40:49Z ip=10.12.4.14 user=d.rao method=GET path=/api/v1/health status=200 latency_ms=15 msg="healthcheck ok"
+2026-12-30T08:41:25Z ip=10.12.4.14 user=d.rao method=GET path=/static/app.js status=200 latency_ms=21 ua=Edge/131.0
+2026-12-30T08:42:02Z ip=10.12.4.14 user=d.rao method=GET path=/dashboard status=200 latency_ms=28 ua=Edge/131.0
+2026-12-30T08:42:42Z ip=10.12.4.14 user=d.rao method=GET path=/api/v1/health status=200 latency_ms=45 msg="healthcheck ok"
+2026-12-30T08:43:13Z ip=10.12.4.14 user=d.rao method=GET path=/healthz status=200 latency_ms=8
+2026-12-30T08:43:51Z ip=10.12.4.14 user=d.rao method=GET path=/static/app.js status=200 latency_ms=11 ua=Edge/131.0
+2026-12-30T08:44:29Z ip=10.12.4.14 user=d.rao method=GET path=/api/v1/health status=200 latency_ms=18 msg="healthcheck ok"

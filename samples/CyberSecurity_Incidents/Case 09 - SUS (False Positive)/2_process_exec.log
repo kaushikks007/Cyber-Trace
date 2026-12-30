@@ -1,0 +1,26 @@
+2026-12-30T08:30:01Z host=WKSTN-FP-09 user=j.nair pid=1810 parent=explorer.exe proc=OneDrive.exe signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:30:39Z host=WKSTN-FP-09 user=j.nair pid=1842 parent=code.exe proc=node.exe signer=OpenJS status=OK project=hr-dashboard
+2026-12-30T08:31:15Z host=WKSTN-FP-09 user=j.nair pid=1865 parent=code.exe proc=git.exe signer=GitForWindows status=OK project=hr-dashboard
+2026-12-30T08:31:52Z host=WKSTN-FP-09 user=j.nair pid=1915 parent=explorer.exe proc=code.exe signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:32:27Z host=WKSTN-FP-09 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:33:04Z host=WKSTN-FP-09 user=j.nair pid=1965 parent=explorer.exe proc=OneDrive.exe signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:33:38Z host=WKSTN-FP-09 user=j.nair pid=1998 parent=explorer.exe proc=EXCEL.EXE signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:34:17Z host=WKSTN-FP-09 user=j.nair pid=2030 parent=explorer.exe proc=OneDrive.exe signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:34:52Z host=WKSTN-FP-09 user=j.nair pid=2071 parent=services.exe proc=svchost.exe signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:35:24Z host=WKSTN-FP-09 user=j.nair pid=2095 parent=explorer.exe proc=EXCEL.EXE signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:36:04Z host=WKSTN-FP-09 user=j.nair pid=2118 parent=explorer.exe proc=OneDrive.exe signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:36:41Z host=WKSTN-FP-09 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:37:12Z host=WKSTN-FP-09 parent=SCCM_Agent.exe proc=certutil.exe signer=Microsoft args="-verify enterprise_root.cer"
+2026-12-30T08:37:52Z host=WKSTN-FP-09 user=j.nair pid=2215 parent=explorer.exe proc=msedge.exe signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:38:25Z host=WKSTN-FP-09 user=j.nair pid=2241 parent=explorer.exe proc=EXCEL.EXE signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:39:02Z host=WKSTN-FP-09 user=j.nair pid=2285 parent=code.exe proc=node.exe signer=OpenJS status=OK project=hr-dashboard
+2026-12-30T08:39:36Z host=WKSTN-FP-09 parent=helpdesk_script.ps1 proc=whoami.exe signer=Microsoft args="/user"
+2026-12-30T08:40:16Z host=WKSTN-FP-09 user=j.nair pid=2346 parent=explorer.exe proc=msedge.exe signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:40:49Z host=WKSTN-FP-09 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:41:29Z host=WKSTN-FP-09 user=j.nair pid=2398 parent=explorer.exe proc=OUTLOOK.EXE signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:42:05Z host=WKSTN-FP-09 user=j.nair pid=2427 parent=code.exe proc=node.exe signer=OpenJS status=OK project=hr-dashboard
+2026-12-30T08:42:36Z host=WKSTN-FP-09 user=j.nair pid=2470 parent=services.exe proc=TiWorker.exe signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:43:17Z host=WKSTN-FP-09 user=j.nair pid=2486 parent=explorer.exe proc=OUTLOOK.EXE signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:43:52Z host=WKSTN-FP-09 user=j.nair pid=2531 parent=explorer.exe proc=code.exe signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:44:28Z host=WKSTN-FP-09 user=j.nair pid=2562 parent=explorer.exe proc=OneDrive.exe signer=Microsoft status=OK project=hr-dashboard
+2026-12-30T08:45:05Z host=WKSTN-FP-09 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"

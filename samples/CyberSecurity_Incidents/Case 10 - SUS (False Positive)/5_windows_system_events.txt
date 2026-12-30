@@ -1,0 +1,26 @@
+EventID=6005 | Time=2026-12-30T08:30:05Z | Level=Information | Source=EventLog | Host=WKSTN-FP-10 | User=t.joseph | Desc=The Event log service was started.
+EventID=19 | Time=2026-12-30T08:30:38Z | Level=Information | Source=WindowsUpdateClient | Host=WKSTN-FP-10 | User=t.joseph | Desc=Installation Successful: Security Intelligence Update.
+EventID=44 | Time=2026-12-30T08:31:14Z | Level=Information | Source=WindowsUpdateClient | Host=WKSTN-FP-10 | User=t.joseph | Desc=Windows Update started downloading an update.
+EventID=1000 | Time=2026-12-30T08:31:52Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WKSTN-FP-10 | User=t.joseph | Desc=Scan has started for scheduled quick check.
+EventID=1001 | Time=2026-12-30T08:32:26Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WKSTN-FP-10 | User=t.joseph | Desc=Scan has finished with zero threats found.
+EventID=1151 | Time=2026-12-30T08:33:04Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WKSTN-FP-10 | User=t.joseph | Desc=Endpoint Protection client health report is OK.
+EventID=37 | Time=2026-12-30T08:33:41Z | Level=Information | Source=Microsoft-Windows-Time-Service | Host=WKSTN-FP-10 | User=t.joseph | Desc=The time provider NtpClient is receiving valid time data.
+EventID=158 | Time=2026-12-30T08:34:13Z | Level=Information | Source=Microsoft-Windows-Time-Service | Host=WKSTN-FP-10 | User=t.joseph | Desc=The time provider VMICTimeProvider indicated normal sync.
+EventID=400 | Time=2026-12-30T08:34:52Z | Level=Information | Source=Microsoft-Windows-WinINet | Host=WKSTN-FP-10 | User=t.joseph | Desc=Network profile switched to managed corporate LAN.
+EventID=1014 | Time=2026-12-30T08:35:24Z | Level=Information | Source=Microsoft-Windows-DNS-Client | Host=WKSTN-FP-10 | User=t.joseph | Desc=Name resolution completed for intranet.corp.local.
+EventID=4625 | Time=2026-12-30T08:36:00Z | Host=WKSTN-FP-10 | Count=3 | Desc=Cached credential refresh after password rotation.
+EventID=100 | Time=2026-12-30T08:36:38Z | Level=Information | Source=Microsoft-Windows-TaskScheduler | Host=WKSTN-FP-10 | User=t.joseph | Desc=Scheduled maintenance task completed normally.
+EventID=6005 | Time=2026-12-30T08:37:15Z | Level=Information | Source=EventLog | Host=WKSTN-FP-10 | User=t.joseph | Desc=The Event log service was started.
+EventID=19 | Time=2026-12-30T08:37:52Z | Level=Information | Source=WindowsUpdateClient | Host=WKSTN-FP-10 | User=t.joseph | Desc=Installation Successful: Security Intelligence Update.
+EventID=44 | Time=2026-12-30T08:38:27Z | Level=Information | Source=WindowsUpdateClient | Host=WKSTN-FP-10 | User=t.joseph | Desc=Windows Update started downloading an update.
+EventID=1000 | Time=2026-12-30T08:39:04Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WKSTN-FP-10 | User=t.joseph | Desc=Scan has started for scheduled quick check.
+EventID=1001 | Time=2026-12-30T08:39:41Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WKSTN-FP-10 | User=t.joseph | Desc=Scan has finished with zero threats found.
+EventID=4798 | Time=2026-12-30T08:40:12Z | Host=WKSTN-FP-10 | Desc=Scheduled Intune compliance check read local group membership.
+EventID=37 | Time=2026-12-30T08:40:51Z | Level=Information | Source=Microsoft-Windows-Time-Service | Host=WKSTN-FP-10 | User=t.joseph | Desc=The time provider NtpClient is receiving valid time data.
+EventID=158 | Time=2026-12-30T08:41:26Z | Level=Information | Source=Microsoft-Windows-Time-Service | Host=WKSTN-FP-10 | User=t.joseph | Desc=The time provider VMICTimeProvider indicated normal sync.
+EventID=400 | Time=2026-12-30T08:42:03Z | Level=Information | Source=Microsoft-Windows-WinINet | Host=WKSTN-FP-10 | User=t.joseph | Desc=Network profile switched to managed corporate LAN.
+EventID=1014 | Time=2026-12-30T08:42:39Z | Level=Information | Source=Microsoft-Windows-DNS-Client | Host=WKSTN-FP-10 | User=t.joseph | Desc=Name resolution completed for intranet.corp.local.
+EventID=7036 | Time=2026-12-30T08:43:17Z | Level=Information | Source=Service Control Manager | Host=WKSTN-FP-10 | User=t.joseph | Desc=The Background Intelligent Transfer Service entered running state.
+EventID=100 | Time=2026-12-30T08:43:50Z | Level=Information | Source=Microsoft-Windows-TaskScheduler | Host=WKSTN-FP-10 | User=t.joseph | Desc=Scheduled maintenance task completed normally.
+EventID=6005 | Time=2026-12-30T08:44:25Z | Level=Information | Source=EventLog | Host=WKSTN-FP-10 | User=t.joseph | Desc=The Event log service was started.
+EventID=19 | Time=2026-12-30T08:45:00Z | Level=Information | Source=WindowsUpdateClient | Host=WKSTN-FP-10 | User=t.joseph | Desc=Installation Successful: Security Intelligence Update.

@@ -1,0 +1,28 @@
+2026-12-30T03:00:04Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=SSO mfa=PUSH host=WIN-SRV-14 app=ci-dashboard
+2026-12-30T03:00:36Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=SSO mfa=BIOMETRIC host=WIN-SRV-14 app=ci-dashboard
+2026-12-30T03:01:14Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T03:01:53Z host=WIN-SRV-14 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T03:02:24Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=KERBEROS mfa=TOTP host=WIN-SRV-14 app=slack-sso
+2026-12-30T03:03:01Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=KEY mfa=CERT host=WIN-SRV-14 app=slack-sso
+2026-12-30T03:03:38Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=KEY mfa=CERT host=WIN-SRV-14 app=git-internal
+2026-12-30T03:04:14Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T03:04:51Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=SSO mfa=BIOMETRIC host=WIN-SRV-14 app=slack-sso
+2026-12-30T03:05:24Z src_ip=49.207.18.90 user=j.patel auth=FAILURE reason=TYPO_PASSWORD host=VPN-GW-01 ticket=INC-5102
+2026-12-30T03:06:04Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=KERBEROS mfa=TOTP host=WIN-SRV-14 app=git-internal
+2026-12-30T03:06:41Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=SSO mfa=PUSH host=WIN-SRV-14 app=ci-dashboard
+2026-12-30T03:07:16Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T03:07:53Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=SSO mfa=BIOMETRIC host=WIN-SRV-14 app=outlook-web
+2026-12-30T03:08:24Z src_ip=185.220.101.44 user=admin auth=FAILURE reason=CREDENTIAL_STUFFING attempts=128 host=WIN-SRV-14
+2026-12-30T03:09:00Z src_ip=185.220.101.44 user=admin auth=SUCCESS reason=IMPOSSIBLE_TRAVEL geo=NL mfa=BYPASSED host=WIN-SRV-14
+2026-12-30T03:17:40Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=SSO mfa=BIOMETRIC host=WIN-SRV-14 app=ci-dashboard
+2026-12-30T03:18:15Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T03:18:49Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=SSO mfa=BIOMETRIC host=WIN-SRV-14 app=corp-portal
+2026-12-30T03:19:27Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=KEY mfa=CERT host=WIN-SRV-14 app=git-internal
+2026-12-30T03:20:05Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=KEY mfa=CERT host=WIN-SRV-14 app=git-internal
+2026-12-30T03:20:41Z host=WIN-SRV-14 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T03:21:16Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T03:21:51Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=SSO mfa=BIOMETRIC host=WIN-SRV-14 app=wiki-hub
+2026-12-30T03:22:25Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=SSO mfa=PUSH host=WIN-SRV-14 app=ci-dashboard
+2026-12-30T03:23:00Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=KERBEROS mfa=TOTP host=WIN-SRV-14 app=corp-portal
+2026-12-30T03:23:37Z src_ip=10.12.4.44 user=j.patel auth=SUCCESS method=SSO mfa=PUSH host=WIN-SRV-14 app=outlook-web
+2026-12-30T03:24:12Z host=WIN-SRV-14 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5

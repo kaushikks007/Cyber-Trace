@@ -1,0 +1,26 @@
+2026-12-30T08:30:02Z action=ALLOW src=10.12.8.31 dst=10.12.0.10 dport=53 proto=UDP app=internal-dns bytes=428 level=INFO
+2026-12-30T08:30:40Z action=ALLOW src=10.12.8.31 dst=13.107.42.14 dport=443 proto=HTTPS app=office365 bytes=45662 level=INFO
+2026-12-30T08:31:17Z action=ALLOW src=10.12.8.31 dst=10.12.2.15 dport=443 proto=HTTPS app=git-internal bytes=60291 level=INFO
+2026-12-30T08:31:53Z action=ALLOW src=10.12.8.31 dst=52.96.165.130 dport=443 proto=HTTPS app=outlook bytes=39554 level=INFO
+2026-12-30T08:32:29Z action=ALLOW src=10.12.8.31 dst=13.107.42.14 dport=443 proto=HTTPS app=office365 bytes=74117 level=INFO
+2026-12-30T08:33:05Z action=ALLOW src=10.12.8.31 dst=10.12.2.15 dport=443 proto=HTTPS app=git-internal bytes=79397 level=INFO
+2026-12-30T08:33:38Z action=ALLOW src=10.12.8.31 dst=52.113.194.132 dport=443 proto=HTTPS app=teams bytes=137585 level=INFO
+2026-12-30T08:34:12Z action=ALLOW src=10.12.8.31 dst=10.12.1.20 dport=443 proto=HTTPS app=intranet bytes=128079 level=INFO
+2026-12-30T08:34:51Z action=ALLOW src=10.12.8.31 dst=52.96.165.130 dport=443 proto=HTTPS app=outlook bytes=13210 level=INFO
+2026-12-30T08:35:24Z action=ALLOW src=10.12.8.31 dst=10.12.0.10 dport=53 proto=UDP query=_dmarc.corp-partner.com type=TXT
+2026-12-30T08:36:01Z action=ALLOW src=10.12.8.31 dst=10.12.2.15 dport=443 proto=HTTPS app=git-internal bytes=116932 level=INFO
+2026-12-30T08:36:39Z action=ALLOW src=10.12.8.31 dst=52.113.194.132 dport=443 proto=HTTPS app=teams bytes=85564 level=INFO
+2026-12-30T08:37:13Z action=ALLOW src=10.12.8.31 dst=140.82.121.4 dport=443 proto=HTTPS app=github bytes=143309 level=INFO
+2026-12-30T08:37:52Z action=ALLOW src=10.12.8.31 dst=10.12.2.15 dport=443 proto=HTTPS app=git-internal bytes=9315 level=INFO
+2026-12-30T08:38:24Z action=ALLOW src=10.12.8.31 dst=10.12.0.10 dport=53 proto=UDP app=internal-dns bytes=470 level=INFO
+2026-12-30T08:39:00Z action=ALLOW src=10.12.8.31 dst=10.12.0.10 dport=53 proto=UDP query=_acme-challenge.corp-partner.com type=TXT
+2026-12-30T08:39:38Z action=ALLOW src=10.12.8.31 dst=13.107.42.14 dport=443 proto=HTTPS app=office365 bytes=112699 level=INFO
+2026-12-30T08:40:14Z action=ALLOW src=10.12.8.31 dst=52.113.194.132 dport=443 proto=HTTPS app=teams bytes=73065 level=INFO
+2026-12-30T08:40:50Z action=ALLOW src=10.12.8.31 dst=10.12.2.15 dport=443 proto=HTTPS app=git-internal bytes=172069 level=INFO
+2026-12-30T08:41:24Z action=ALLOW src=10.12.8.31 dst=10.12.2.15 dport=443 proto=HTTPS app=git-internal bytes=38931 level=INFO
+2026-12-30T08:42:03Z action=ALLOW src=10.12.8.31 dst=52.96.165.130 dport=443 proto=HTTPS app=outlook bytes=148961 level=INFO
+2026-12-30T08:42:36Z action=ALLOW src=10.12.8.31 dst=20.190.159.0 dport=443 proto=HTTPS app=entra-sso bytes=64865 level=INFO
+2026-12-30T08:43:13Z action=ALLOW src=10.12.8.31 dst=52.113.194.132 dport=443 proto=HTTPS app=teams bytes=104829 level=INFO
+2026-12-30T08:43:52Z action=ALLOW src=10.12.8.31 dst=10.12.1.20 dport=443 proto=HTTPS app=intranet bytes=69435 level=INFO
+2026-12-30T08:44:24Z action=ALLOW src=10.12.8.31 dst=10.12.0.5 dport=123 proto=NTP app=time-sync bytes=133 level=INFO
+2026-12-30T08:45:05Z action=ALLOW src=10.12.8.31 dst=20.190.159.0 dport=443 proto=HTTPS app=entra-sso bytes=31863 level=INFO

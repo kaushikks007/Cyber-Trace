@@ -1,0 +1,25 @@
+2026-12-30T08:30:02Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-07 app=wiki-hub
+2026-12-30T08:30:40Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-SAFE-07 app=slack-sso
+2026-12-30T08:31:12Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:31:53Z host=WKSTN-SAFE-07 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:32:27Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-SAFE-07 app=corp-portal
+2026-12-30T08:33:00Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=KEY mfa=CERT host=WKSTN-SAFE-07 app=corp-portal
+2026-12-30T08:33:37Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-07 app=slack-sso
+2026-12-30T08:34:17Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:34:53Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-07 app=git-internal
+2026-12-30T08:35:30Z host=WKSTN-SAFE-07 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:36:05Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-07 app=outlook-web
+2026-12-30T08:36:38Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-07 app=outlook-web
+2026-12-30T08:37:13Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:37:52Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-07 app=ci-dashboard
+2026-12-30T08:38:25Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=KEY mfa=CERT host=WKSTN-SAFE-07 app=git-internal
+2026-12-30T08:39:00Z host=WKSTN-SAFE-07 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:39:36Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-07 app=vpn-office
+2026-12-30T08:40:15Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:40:54Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-07 app=outlook-web
+2026-12-30T08:41:30Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-07 app=outlook-web
+2026-12-30T08:42:02Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-07 app=jira-app
+2026-12-30T08:42:42Z host=WKSTN-SAFE-07 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:43:15Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:43:48Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-SAFE-07 app=slack-sso
+2026-12-30T08:44:28Z src_ip=10.12.4.17 user=v.pillai auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-07 app=vpn-office

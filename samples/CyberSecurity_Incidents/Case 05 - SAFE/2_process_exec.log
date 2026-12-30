@@ -1,0 +1,25 @@
+2026-12-30T08:30:06Z host=WKSTN-SAFE-05 user=s.nair pid=1812 parent=services.exe proc=SearchIndexer.exe signer=Microsoft status=OK project=crm-client
+2026-12-30T08:30:40Z host=WKSTN-SAFE-05 user=s.nair pid=1844 parent=code.exe proc=python.exe signer=PythonSoftware status=OK project=crm-client
+2026-12-30T08:31:16Z host=WKSTN-SAFE-05 user=s.nair pid=1889 parent=explorer.exe proc=notepad.exe signer=Microsoft status=OK project=crm-client
+2026-12-30T08:31:53Z host=WKSTN-SAFE-05 user=s.nair pid=1938 parent=code.exe proc=git.exe signer=GitForWindows status=OK project=crm-client
+2026-12-30T08:32:29Z host=WKSTN-SAFE-05 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:33:00Z host=WKSTN-SAFE-05 user=s.nair pid=1990 parent=services.exe proc=TiWorker.exe signer=Microsoft status=OK project=crm-client
+2026-12-30T08:33:39Z host=WKSTN-SAFE-05 user=s.nair pid=2023 parent=code.exe proc=node.exe signer=OpenJS status=OK project=crm-client
+2026-12-30T08:34:13Z host=WKSTN-SAFE-05 user=s.nair pid=2061 parent=explorer.exe proc=code.exe signer=Microsoft status=OK project=crm-client
+2026-12-30T08:34:48Z host=WKSTN-SAFE-05 user=s.nair pid=2111 parent=services.exe proc=MsMpEng.exe signer=Microsoft status=OK project=crm-client
+2026-12-30T08:35:27Z host=WKSTN-SAFE-05 user=s.nair pid=2162 parent=explorer.exe proc=Teams.exe signer=Microsoft status=OK project=crm-client
+2026-12-30T08:36:01Z host=WKSTN-SAFE-05 user=s.nair pid=2197 parent=services.exe proc=svchost.exe signer=Microsoft status=OK project=crm-client
+2026-12-30T08:36:38Z host=WKSTN-SAFE-05 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:37:13Z host=WKSTN-SAFE-05 user=s.nair pid=2252 parent=services.exe proc=MsMpEng.exe signer=Microsoft status=OK project=crm-client
+2026-12-30T08:37:51Z host=WKSTN-SAFE-05 user=s.nair pid=2302 parent=explorer.exe proc=OUTLOOK.EXE signer=Microsoft status=OK project=crm-client
+2026-12-30T08:38:26Z host=WKSTN-SAFE-05 user=s.nair pid=2333 parent=code.exe proc=git.exe signer=GitForWindows status=OK project=crm-client
+2026-12-30T08:39:04Z host=WKSTN-SAFE-05 user=s.nair pid=2378 parent=services.exe proc=svchost.exe signer=Microsoft status=OK project=crm-client
+2026-12-30T08:39:39Z host=WKSTN-SAFE-05 user=s.nair pid=2406 parent=explorer.exe proc=code.exe signer=Microsoft status=OK project=crm-client
+2026-12-30T08:40:12Z host=WKSTN-SAFE-05 user=s.nair pid=2437 parent=code.exe proc=node.exe signer=OpenJS status=OK project=crm-client
+2026-12-30T08:40:51Z host=WKSTN-SAFE-05 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:41:25Z host=WKSTN-SAFE-05 user=s.nair pid=2514 parent=explorer.exe proc=WINWORD.EXE signer=Microsoft status=OK project=crm-client
+2026-12-30T08:42:01Z host=WKSTN-SAFE-05 user=s.nair pid=2557 parent=services.exe proc=TiWorker.exe signer=Microsoft status=OK project=crm-client
+2026-12-30T08:42:37Z host=WKSTN-SAFE-05 user=s.nair pid=2597 parent=explorer.exe proc=EXCEL.EXE signer=Microsoft status=OK project=crm-client
+2026-12-30T08:43:16Z host=WKSTN-SAFE-05 user=s.nair pid=2633 parent=code.exe proc=git.exe signer=GitForWindows status=OK project=crm-client
+2026-12-30T08:43:53Z host=WKSTN-SAFE-05 user=s.nair pid=2658 parent=explorer.exe proc=EXCEL.EXE signer=Microsoft status=OK project=crm-client
+2026-12-30T08:44:29Z host=WKSTN-SAFE-05 user=s.nair pid=2700 parent=explorer.exe proc=notepad.exe signer=Microsoft status=OK project=crm-client

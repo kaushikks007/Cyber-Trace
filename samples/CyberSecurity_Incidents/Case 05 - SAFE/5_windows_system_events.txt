@@ -1,0 +1,25 @@
+EventID=6005 | Time=2026-12-30T08:30:03Z | Level=Information | Source=EventLog | Host=WKSTN-SAFE-05 | User=s.nair | Desc=The Event log service was started.
+EventID=19 | Time=2026-12-30T08:30:39Z | Level=Information | Source=WindowsUpdateClient | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Installation Successful: Security Intelligence Update.
+EventID=44 | Time=2026-12-30T08:31:12Z | Level=Information | Source=WindowsUpdateClient | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Windows Update started downloading an update.
+EventID=1000 | Time=2026-12-30T08:31:54Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Scan has started for scheduled quick check.
+EventID=1001 | Time=2026-12-30T08:32:24Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Scan has finished with zero threats found.
+EventID=1151 | Time=2026-12-30T08:33:00Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Endpoint Protection client health report is OK.
+EventID=12 | Time=2026-12-30T08:33:40Z | Level=Information | Source=Microsoft-Windows-Kernel-General | Host=WKSTN-SAFE-05 | User=s.nair | Desc=The operating system booted cleanly.
+EventID=37 | Time=2026-12-30T08:34:13Z | Level=Information | Source=Microsoft-Windows-Time-Service | Host=WKSTN-SAFE-05 | User=s.nair | Desc=The time provider NtpClient is receiving valid time data.
+EventID=158 | Time=2026-12-30T08:34:53Z | Level=Information | Source=Microsoft-Windows-Time-Service | Host=WKSTN-SAFE-05 | User=s.nair | Desc=The time provider VMICTimeProvider indicated normal sync.
+EventID=400 | Time=2026-12-30T08:35:28Z | Level=Information | Source=Microsoft-Windows-WinINet | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Network profile switched to managed corporate LAN.
+EventID=1014 | Time=2026-12-30T08:36:04Z | Level=Information | Source=Microsoft-Windows-DNS-Client | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Name resolution completed for intranet.corp.local.
+EventID=7036 | Time=2026-12-30T08:36:37Z | Level=Information | Source=Service Control Manager | Host=WKSTN-SAFE-05 | User=s.nair | Desc=The Background Intelligent Transfer Service entered running state.
+EventID=100 | Time=2026-12-30T08:37:16Z | Level=Information | Source=Microsoft-Windows-TaskScheduler | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Scheduled maintenance task completed normally.
+EventID=102 | Time=2026-12-30T08:37:48Z | Level=Information | Source=Microsoft-Windows-TaskScheduler | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Task Scheduler successfully finished routine cache cleanup.
+EventID=6005 | Time=2026-12-30T08:38:24Z | Level=Information | Source=EventLog | Host=WKSTN-SAFE-05 | User=s.nair | Desc=The Event log service was started.
+EventID=19 | Time=2026-12-30T08:39:01Z | Level=Information | Source=WindowsUpdateClient | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Installation Successful: Security Intelligence Update.
+EventID=44 | Time=2026-12-30T08:39:40Z | Level=Information | Source=WindowsUpdateClient | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Windows Update started downloading an update.
+EventID=1000 | Time=2026-12-30T08:40:13Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Scan has started for scheduled quick check.
+EventID=1001 | Time=2026-12-30T08:40:50Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Scan has finished with zero threats found.
+EventID=1151 | Time=2026-12-30T08:41:27Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Endpoint Protection client health report is OK.
+EventID=12 | Time=2026-12-30T08:42:06Z | Level=Information | Source=Microsoft-Windows-Kernel-General | Host=WKSTN-SAFE-05 | User=s.nair | Desc=The operating system booted cleanly.
+EventID=37 | Time=2026-12-30T08:42:39Z | Level=Information | Source=Microsoft-Windows-Time-Service | Host=WKSTN-SAFE-05 | User=s.nair | Desc=The time provider NtpClient is receiving valid time data.
+EventID=158 | Time=2026-12-30T08:43:13Z | Level=Information | Source=Microsoft-Windows-Time-Service | Host=WKSTN-SAFE-05 | User=s.nair | Desc=The time provider VMICTimeProvider indicated normal sync.
+EventID=400 | Time=2026-12-30T08:43:53Z | Level=Information | Source=Microsoft-Windows-WinINet | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Network profile switched to managed corporate LAN.
+EventID=1014 | Time=2026-12-30T08:44:26Z | Level=Information | Source=Microsoft-Windows-DNS-Client | Host=WKSTN-SAFE-05 | User=s.nair | Desc=Name resolution completed for intranet.corp.local.

@@ -1,0 +1,26 @@
+2026-12-30T08:30:01Z host=WKSTN-FP-10 user=t.joseph pid=1804 parent=explorer.exe proc=msedge.exe signer=Microsoft status=OK project=audit-app
+2026-12-30T08:30:36Z host=WKSTN-FP-10 user=t.joseph pid=1850 parent=code.exe proc=node.exe signer=OpenJS status=OK project=audit-app
+2026-12-30T08:31:15Z host=WKSTN-FP-10 user=t.joseph pid=1872 parent=services.exe proc=SearchIndexer.exe signer=Microsoft status=OK project=audit-app
+2026-12-30T08:31:50Z host=WKSTN-FP-10 user=t.joseph pid=1894 parent=explorer.exe proc=WINWORD.EXE signer=Microsoft status=OK project=audit-app
+2026-12-30T08:32:28Z host=WKSTN-FP-10 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:33:01Z host=WKSTN-FP-10 user=t.joseph pid=1961 parent=services.exe proc=MsMpEng.exe signer=Microsoft status=OK project=audit-app
+2026-12-30T08:33:38Z host=WKSTN-FP-10 user=t.joseph pid=2006 parent=services.exe proc=SearchIndexer.exe signer=Microsoft status=OK project=audit-app
+2026-12-30T08:34:12Z host=WKSTN-FP-10 user=t.joseph pid=2023 parent=explorer.exe proc=WINWORD.EXE signer=Microsoft status=OK project=audit-app
+2026-12-30T08:34:51Z host=WKSTN-FP-10 user=t.joseph pid=2070 parent=explorer.exe proc=Teams.exe signer=Microsoft status=OK project=audit-app
+2026-12-30T08:35:26Z host=WKSTN-FP-10 user=t.joseph pid=2094 parent=explorer.exe proc=msedge.exe signer=Microsoft status=OK project=audit-app
+2026-12-30T08:36:02Z host=WKSTN-FP-10 user=t.joseph pid=2111 parent=services.exe proc=TiWorker.exe signer=Microsoft status=OK project=audit-app
+2026-12-30T08:36:38Z host=WKSTN-FP-10 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:37:12Z host=WKSTN-FP-10 parent=SCCM_Agent.exe proc=certutil.exe signer=Microsoft args="-verify enterprise_root.cer"
+2026-12-30T08:37:53Z host=WKSTN-FP-10 user=t.joseph pid=2217 parent=explorer.exe proc=WINWORD.EXE signer=Microsoft status=OK project=audit-app
+2026-12-30T08:38:29Z host=WKSTN-FP-10 user=t.joseph pid=2238 parent=services.exe proc=TiWorker.exe signer=Microsoft status=OK project=audit-app
+2026-12-30T08:39:04Z host=WKSTN-FP-10 user=t.joseph pid=2273 parent=explorer.exe proc=OUTLOOK.EXE signer=Microsoft status=OK project=audit-app
+2026-12-30T08:39:36Z host=WKSTN-FP-10 parent=helpdesk_script.ps1 proc=whoami.exe signer=Microsoft args="/user"
+2026-12-30T08:40:16Z host=WKSTN-FP-10 user=t.joseph pid=2333 parent=code.exe proc=node.exe signer=OpenJS status=OK project=audit-app
+2026-12-30T08:40:53Z host=WKSTN-FP-10 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:41:28Z host=WKSTN-FP-10 user=t.joseph pid=2392 parent=explorer.exe proc=Teams.exe signer=Microsoft status=OK project=audit-app
+2026-12-30T08:42:02Z host=WKSTN-FP-10 user=t.joseph pid=2432 parent=explorer.exe proc=Teams.exe signer=Microsoft status=OK project=audit-app
+2026-12-30T08:42:41Z host=WKSTN-FP-10 user=t.joseph pid=2459 parent=explorer.exe proc=EXCEL.EXE signer=Microsoft status=OK project=audit-app
+2026-12-30T08:43:14Z host=WKSTN-FP-10 user=t.joseph pid=2500 parent=explorer.exe proc=OUTLOOK.EXE signer=Microsoft status=OK project=audit-app
+2026-12-30T08:43:53Z host=WKSTN-FP-10 user=t.joseph pid=2529 parent=explorer.exe proc=code.exe signer=Microsoft status=OK project=audit-app
+2026-12-30T08:44:27Z host=WKSTN-FP-10 user=t.joseph pid=2568 parent=services.exe proc=SearchIndexer.exe signer=Microsoft status=OK project=audit-app
+2026-12-30T08:45:03Z host=WKSTN-FP-10 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"

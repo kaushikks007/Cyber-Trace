@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Runtime / caches
+uploads/
+unsloth_compiled_cache/
+
+# Heavy ML checkpoints & model weights
+training/checkpoints/
+training/cybertrace_lora/*.safetensors
+training/cybertrace_lora/tokenizer.json
+*.pt
+*.pth
+*.bin
+*.gguf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

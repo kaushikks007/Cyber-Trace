@@ -1,0 +1,26 @@
+2026-12-30T08:30:03Z ip=10.12.8.28 user=m.das method=GET path=/api/v1/health status=200 latency_ms=22 msg="healthcheck ok"
+2026-12-30T08:30:38Z ip=10.12.8.28 user=m.das method=GET path=/healthz status=200 latency_ms=7
+2026-12-30T08:31:16Z ip=10.12.8.28 user=m.das method=GET path=/docs/index.html status=200 latency_ms=26
+2026-12-30T08:31:52Z ip=10.12.8.28 user=m.das method=GET path=/api/v1/notifications status=200 latency_ms=11
+2026-12-30T08:32:27Z ip=10.12.8.28 user=m.das method=GET path=/api/v1/profile status=200 latency_ms=8
+2026-12-30T08:33:00Z ip=10.12.8.28 user=m.das method=GET path=/docs/index.html status=200 latency_ms=38
+2026-12-30T08:33:41Z ip=10.12.8.28 user=m.das method=GET path=/docs/index.html status=200 latency_ms=35
+2026-12-30T08:34:12Z ip=10.12.8.28 user=m.das method=GET path=/projects/ledger-portal/overview status=200 latency_ms=44
+2026-12-30T08:34:48Z ip=10.12.9.28 method=GET path=/admin/ status=403 ua=QualysGuard-Internal/5.2
+2026-12-30T08:35:29Z ip=10.12.8.28 user=m.das method=GET path=/api/v1/health status=200 latency_ms=17 msg="healthcheck ok"
+2026-12-30T08:36:03Z ip=10.12.8.28 user=m.das method=GET path=/static/styles.css status=304 latency_ms=24
+2026-12-30T08:36:37Z ip=10.12.8.28 user=m.das method=GET path=/healthz status=200 latency_ms=31
+2026-12-30T08:37:15Z ip=10.12.8.28 user=m.das method=GET path=/docs/index.html status=200 latency_ms=40
+2026-12-30T08:37:48Z ip=10.12.8.28 user=m.das method=GET path=/projects/ledger-portal/overview status=200 latency_ms=41
+2026-12-30T08:38:24Z ip=10.12.9.28 method=GET path=/status.json status=200 ua=QualysGuard-Internal/5.2
+2026-12-30T08:39:00Z ip=10.12.8.28 user=m.das method=GET path=/docs/index.html status=200 latency_ms=34
+2026-12-30T08:39:37Z ip=10.12.8.28 user=m.das method=GET path=/api/v1/health status=200 latency_ms=42 msg="healthcheck ok"
+2026-12-30T08:40:15Z ip=10.12.8.28 user=m.das method=GET path=/healthz status=200 latency_ms=25
+2026-12-30T08:40:49Z ip=10.12.8.28 user=m.das method=GET path=/metrics status=200 latency_ms=26
+2026-12-30T08:41:25Z ip=10.12.8.28 user=m.das method=GET path=/api/v1/health status=200 latency_ms=15 msg="healthcheck ok"
+2026-12-30T08:42:01Z ip=10.12.8.28 user=m.das method=GET path=/api/v1/notifications status=200 latency_ms=41
+2026-12-30T08:42:37Z ip=10.12.8.28 user=m.das method=GET path=/docs/index.html status=200 latency_ms=34
+2026-12-30T08:43:15Z ip=10.12.8.28 user=m.das method=GET path=/healthz status=200 latency_ms=18
+2026-12-30T08:43:51Z ip=10.12.8.28 user=m.das method=GET path=/metrics status=200 latency_ms=45
+2026-12-30T08:44:29Z ip=10.12.8.28 user=m.das method=GET path=/dashboard status=200 latency_ms=20
+2026-12-30T08:45:01Z ip=10.12.8.28 user=m.das method=GET path=/static/styles.css status=200 latency_ms=41

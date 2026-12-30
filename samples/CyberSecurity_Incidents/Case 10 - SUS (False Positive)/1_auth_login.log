@@ -1,0 +1,26 @@
+2026-12-30T08:30:03Z src_ip=10.12.8.30 user=t.joseph auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-10 app=slack-sso
+2026-12-30T08:30:40Z src_ip=10.12.8.30 user=t.joseph auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-10 app=ci-dashboard
+2026-12-30T08:31:15Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:31:51Z host=WKSTN-FP-10 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:32:25Z src_ip=10.12.8.30 user=t.joseph auth=SUCCESS method=KEY mfa=CERT host=WKSTN-FP-10 app=git-internal
+2026-12-30T08:33:04Z src_ip=10.12.8.30 user=t.joseph auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-10 app=wiki-hub
+2026-12-30T08:33:37Z src_ip=10.12.8.30 user=t.joseph auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-FP-10 app=slack-sso
+2026-12-30T08:34:16Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:34:49Z src_ip=10.12.8.30 user=t.joseph auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-FP-10 app=wiki-hub
+2026-12-30T08:35:25Z host=WKSTN-FP-10 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:36:05Z src_ip=10.12.8.30 user=t.joseph auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-10 app=wiki-hub
+2026-12-30T08:36:36Z src_ip=49.207.18.30 user=t.joseph auth=FAILURE reason=TYPO_PASSWORD host=VPN-GW-01 ticket=INC-4410
+2026-12-30T08:37:16Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:37:48Z src_ip=49.207.18.30 user=t.joseph auth=SUCCESS reason=TRAVEL_ROAMING mfa=BIOMETRIC host=VPN-GW-01 travel_approved=true
+2026-12-30T08:38:26Z src_ip=10.12.8.30 user=t.joseph auth=SUCCESS method=KEY mfa=CERT host=WKSTN-FP-10 app=slack-sso
+2026-12-30T08:39:00Z host=WKSTN-FP-10 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:39:36Z src_ip=10.12.8.30 user=t.joseph auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-10 app=corp-portal
+2026-12-30T08:40:15Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:40:52Z src_ip=10.12.8.30 user=t.joseph auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-10 app=corp-portal
+2026-12-30T08:41:26Z src_ip=10.12.8.30 user=t.joseph auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-10 app=outlook-web
+2026-12-30T08:42:02Z src_ip=10.12.8.30 user=t.joseph auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-FP-10 app=wiki-hub
+2026-12-30T08:42:40Z host=WKSTN-FP-10 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:43:14Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:43:52Z src_ip=10.12.8.30 user=t.joseph auth=SUCCESS method=KEY mfa=CERT host=WKSTN-FP-10 app=outlook-web
+2026-12-30T08:44:28Z src_ip=10.12.8.30 user=t.joseph auth=SUCCESS method=KEY mfa=CERT host=WKSTN-FP-10 app=corp-portal
+2026-12-30T08:45:04Z src_ip=10.12.8.30 user=t.joseph auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-FP-10 app=corp-portal

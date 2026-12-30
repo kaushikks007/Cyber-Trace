@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberTrace — AI Digital Forensics Assistant</title>
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Floating Rounded Navbar (Template Style) -->
+    <div class="navbar-wrap">
+      <header class="toolbar">
+        <div class="brand">
+          <img src="/logo.png" class="brand-logo" alt="CyberTrace logo" />
+          <span class="brand-name"><span class="brand-cyber">Cyber</span><span class="brand-trace">Trace</span></span>
+        </div>
+
+        <nav class="mode-switch" role="tablist" aria-label="Workspace mode">
+          <button id="mode-upload" class="mode-btn" data-mode="upload">Upload (6)</button>
+          <button id="mode-explorer" class="mode-btn active" data-mode="explorer">Logs</button>
+          <button id="mode-timeline" class="mode-btn" data-mode="timeline">Timeline</button>
+          <button id="mode-evidence" class="mode-btn" data-mode="evidence">Evidence &amp; Gaps</button>
+          <button id="mode-report" class="mode-btn" data-mode="report">Report</button>
+        </nav>
+
+        <div class="toolbar-spacer"></div>
+
+        <div class="toolbar-group">
+          <button id="btn-highlighters" class="btn btn-nav-subtle" title="Configure syntax highlighters">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 11-6 6v3h9l3-3" />
+              <path d="m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4" />
+            </svg>
+            Highlighter
+          </button>
+          <button id="btn-export-report" class="btn btn-nav-subtle hidden" aria-hidden="true" tabindex="-1">Report</button>
+          <button id="btn-export" class="btn btn-outline" title="Export filtered log matches">Export</button>
+          <button id="btn-goto" class="btn btn-nav-subtle hidden" aria-hidden="true" tabindex="-1">Go to</button>
+          <button id="btn-incident" class="btn btn-outline" title="Load 6-log attacked laptop sample">Load Sample</button>
+          <button id="btn-open" class="btn btn-dark" title="Open log file (Ctrl+O)">Open Logs</button>
+          <button id="btn-chat-toggle" class="btn btn-dark hidden" aria-hidden="true" tabindex="-1">Assistant</button>
+          <button id="btn-help" class="btn btn-icon-only" title="Keyboard shortcuts (?)">?</button>
+        </div>
+      </header>
+    </div>
+
+    <!-- Main Body -->
+    <div class="main-shell">
+      <div class="left-column">
+        <!-- File Tabs Bar (hidden cleanly when no files open so hero template breathes!) -->
+        <nav id="tab-bar" class="tab-bar" role="tablist" aria-label="Open log files">
+          <div id="tab-list" class="tab-list"></div>
+          <button id="btn-tab-add" class="tab-add" title="Open another file">+</button>
+        </nav>
+
+        <!-- VIEW 0: 6-Log Drag & Drop Upload Center -->
+        <div id="view-upload" class="view-panel hidden">
+          <div class="panel-toolbar">
+            <div class="panel-title-block">
+              <h2 class="section-heading">Upload 6 Laptop Log Types</h2>
+              <span class="muted">Supports .log, .txt, .json, .jsonl, .csv, .tsv — drop individually or all 6 at once.</span>
+            </div>
+            <div class="toolbar-spacer"></div>
+            <label class="inline-label" title="Clear previous case logs automatically when uploading a new batch">
+              <input id="chk-replace-uploads" type="checkbox" checked /> Replace previous logs
+            </label>
+            <button id="btn-upload-clear" class="btn" title="Close all open log tabs">Clear logs</button>
+            <button id="btn-upload-demo" class="btn btn-outline">Load 6-Log Sample</button>
+            <button id="btn-upload-analyze" class="btn btn-primary">Analyze Logs → Report</button>
+          </div>
+          <div class="forensics-scroll">
+            <div id="multi-dropzone" class="multi-dropzone" tabindex="0">
+              <h3 class="drop-title">Drop all 6 logs here at once</h3>
+              <p class="muted" style="margin:0">Files are auto-classified into Auth, Process, Files, Network, Windows System, and App/Web.</p>
+              <input id="input-multi-upload" type="file" multiple accept=".log,.txt,.json,.jsonl,.csv,.tsv" class="hidden" />
+            </div>
+            <div id="upload-slots-grid" class="upload-slots-grid"></div>
+            <div id="upload-pillars-preview" class="pillar-grid" style="margin-top:16px"></div>
+          </div>
+        </div>
+
+        <!-- VIEW 1: Log Explorer (with Template Hero Empty State!) -->
+        <div id="view-explorer" class="view-panel">
+          <section id="search-bar" class="search-bar" aria-label="Log search">
+            <div class="search-input-wrap">
+              <span class="search-glyph" aria-hidden="true">/</span>
+              <input
+                id="search-input"
+                class="search-input"
+                type="text"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="Search logs... e.g. (failed OR accepted) AND 198.51.100.77 AND NOT healthcheck"
+              />
+              <button id="btn-history" class="search-mini-btn" title="Search history">▾</button>
+              <div id="history-dropdown" class="history-dropdown hidden" role="listbox"></div>
+            </div>
+
+            <div class="toggle-group" role="group" aria-label="Search options">
+              <button id="opt-regex" class="pill active" title="Regular expression mode">.*</button>
+              <button id="opt-case" class="pill" title="Case sensitive">Aa</button>
+              <button id="opt-word" class="pill" title="Whole word">\b</button>
+              <button id="opt-bool" class="pill active" title="Boolean operators: AND, OR, NOT, ( )">AND/OR</button>
+            </div>
+
+            <div class="search-actions">
+              <button id="btn-find" class="btn btn-primary">Find</button>
+              <button id="btn-prev" class="btn btn-icon-only" title="Previous match (N)">↑</button>
+              <button id="btn-next" class="btn btn-icon-only" title="Next match (n)">↓</button>
+              <button id="btn-clear-search" class="btn" title="Clear search">Clear</button>
+            </div>
+
+            <div id="search-stats" class="search-stats">
+              <span id="search-stats-text">Ready</span>
+              <div id="search-progress-track" class="progress-track hidden">
+                <div id="search-progress-fill" class="progress-fill"></div>
+              </div>
+            </div>
+          </section>
+
+          <main id="workspace" class="workspace">
+            <section id="main-pane" class="pane main-pane">
+              <div id="main-pane-header" class="pane-header">
+                <span class="pane-title">Main Log Stream</span>
+                <span id="main-pane-meta" class="pane-meta">No file open</span>
+              </div>
+              <div class="pane-body">
+                <div id="main-scroller" class="scroller" tabindex="0">
+                  <div id="main-spacer" class="scroller-spacer"></div>
+                  <div id="main-viewport" class="scroller-viewport"></div>
+                </div>
+                <canvas id="overview-canvas" class="overview-canvas" width="22" height="400" title="Match Overview — click or drag to jump"></canvas>
+              </div>
+
+              <!-- TEMPLATE HERO EMPTY STATE -->
+              <div id="empty-state" class="empty-state">
+                <div class="hero-stage">
+                  <h1 class="hero-heading">Trace &amp; Investigate Incidents<br />with Forensics Assistant</h1>
+                  <p class="hero-subheading">
+                    Correlate scattered laptop logs, fix skewed clocks, filter out normal noise, detect missing records, and verify every finding with line-level proof.
+                  </p>
+
+                  <!-- Orange Rounded Action Card with subtle SVG circuit pattern (Template match!) -->
+                  <div class="hero-orange-card">
+                    <svg class="hero-circuit" viewBox="0 0 800 220" preserveAspectRatio="none" aria-hidden="true">
+                      <g fill="none" stroke="rgba(255,253,248,0.22)" stroke-width="1.5">
+                        <path d="M0 40 H120 L150 70 H230" />
+                        <path d="M0 110 H90 L130 150 H210" />
+                        <path d="M800 35 H670 L640 65 H560" />
+                        <path d="M800 130 H690 L650 170 H540" />
+                        <path d="M740 220 V170 L700 130" />
+                        <circle cx="230" cy="70" r="3" />
+                        <circle cx="210" cy="150" r="3" />
+                        <circle cx="560" cy="65" r="3" />
+                        <circle cx="540" cy="170" r="3" />
+                      </g>
+                    </svg>
+                    <div class="hero-card-inner">
+                      <p class="hero-card-prompt">Enter a log file path to investigate with your AI assistant in seconds</p>
+                      <form id="hero-open-form" class="hero-input-row">
+                        <input
+                          id="hero-path-input"
+                          class="hero-path-input"
+                          type="text"
+                          placeholder="C:\cybermind\cybermind\samples\attacked_laptop\1_auth_login.log"
+                          autocomplete="off"
+                        />
+                        <button type="submit" class="btn btn-dark hero-submit">Analyze</button>
+                      </form>
+                      <div class="hero-card-links">
+                        <button id="btn-empty-incident" class="hero-link-btn" type="button">Load 6-log sample</button>
+                        <span>·</span>
+                        <button id="btn-empty-upload" class="hero-link-btn" type="button">Drop all 6 logs</button>
+                        <span>·</span>
+                        <button id="btn-empty-open" class="hero-link-btn" type="button">Browse computer</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ANALYZE GATE (shown after uploading logs until user clicks Analyze) -->
+              <div id="analyze-gate" class="empty-state hidden">
+                <div class="hero-stage">
+                  <div class="hero-orange-card analyze-gate-card">
+                    <svg class="hero-circuit" viewBox="0 0 800 220" preserveAspectRatio="none" aria-hidden="true">
+                      <g fill="none" stroke="rgba(255,253,248,0.22)" stroke-width="1.5">
+                        <path d="M0 40 H120 L150 70 H230" />
+                        <path d="M0 110 H90 L130 150 H210" />
+                        <path d="M800 35 H670 L640 65 H560" />
+                        <path d="M800 130 H690 L650 170 H540" />
+                        <path d="M740 220 V170 L700 130" />
+                        <circle cx="230" cy="70" r="3" />
+                        <circle cx="210" cy="150" r="3" />
+                        <circle cx="560" cy="65" r="3" />
+                        <circle cx="540" cy="170" r="3" />
+                      </g>
+                    </svg>
+                    <div class="hero-card-inner">
+                      <div id="analyze-gate-idle">
+                        <h2 class="analyze-gate-title">Logs Uploaded &amp; Ready</h2>
+                        <p id="analyze-gate-subtitle" class="hero-card-prompt">Click Analyze to run correlation and show the logs.</p>
+                        <div id="analyze-gate-files" class="analyze-gate-files"></div>
+                        <div class="analyze-gate-actions">
+                          <button id="btn-gate-analyze" class="btn btn-dark hero-submit" type="button">Analyze</button>
+                          <button id="btn-gate-back-upload" class="hero-link-btn" type="button">Back to Upload</button>
+                        </div>
+                      </div>
+
+                      <!-- Car-Engine Tachometer Startup Sequence -->
+                      <div id="analyze-engine" class="engine-start hidden" aria-live="polite">
+                        <div id="engine-dial-wrap" class="engine-dial-wrap">
+                          <svg class="engine-gauge" viewBox="0 0 260 190" aria-hidden="true">
+                            <defs>
+                              <linearGradient id="eng-arc-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#9CA3AF" />
+                                <stop offset="58%" stop-color="#E85D04" />
+                                <stop offset="100%" stop-color="#FF4D00" />
+                              </linearGradient>
+                              <filter id="eng-glow" x="-30%" y="-30%" width="160%" height="160%">
+                                <feGaussianBlur stdDeviation="3.5" result="blur" />
+                                <feMerge>
+                                  <feMergeNode in="blur" />
+                                  <feMergeNode in="SourceGraphic" />
+                                </feMerge>
+                              </filter>
+                            </defs>
+                            <!-- Outer subtle bezel (exact 244 deg arc: -122° to +122° around 130,112 r=88) -->
+                            <path d="M 55.4 158.6 A 88 88 0 1 1 204.6 158.6" fill="none" stroke="rgba(255,253,248,0.12)" stroke-width="13" stroke-linecap="round" />
+                            <!-- Redline zone marker (from 68.3° to 122°) -->
+                            <path d="M 211.8 79.5 A 88 88 0 0 1 204.6 158.6" fill="none" stroke="rgba(232,93,4,0.42)" stroke-width="13" stroke-linecap="round" />
+                            <!-- Active sweeping progress arc -->
+                            <path id="engine-arc" d="M 55.4 158.6 A 88 88 0 1 1 204.6 158.6" fill="none" stroke="url(#eng-arc-grad)" stroke-width="13" stroke-linecap="round" stroke-dasharray="375" stroke-dashoffset="375" filter="url(#eng-glow)" />
+                            <!-- Tick marks -->
+                            <g id="engine-ticks" stroke="rgba(255,253,248,0.45)" stroke-width="2" stroke-linecap="round"></g>
+                            <!-- Sweeping needle -->
+                            <g id="engine-needle" transform="rotate(-122 130 112)">
+                              <polygon points="127,112 133,112 130,36" fill="#FFFDF8" filter="url(#eng-glow)" />
+                              <polygon points="128.5,112 131.5,112 130,40" fill="#E85D04" />
+                            </g>
+                            <!-- Center ignition hub -->
+                            <circle cx="130" cy="112" r="16" fill="#2A2A30" stroke="rgba(255,253,248,0.22)" stroke-width="2" />
+                            <circle id="engine-hub-ring" cx="130" cy="112" r="10.5" fill="none" stroke="#E85D04" stroke-width="2.5" opacity="0.4" />
+                            <circle cx="130" cy="112" r="4.5" fill="#FFFDF8" />
+                          </svg>
+                          <div class="engine-readout">
+                            <span id="engine-rpm">0.0</span>
+                            <span class="engine-unit">×1000 RPM</span>
+                          </div>
+                        </div>
+                        <div id="engine-stage" class="engine-stage">Igniting analyzer…</div>
+                        <div class="engine-lights" aria-hidden="true">
+                          <span class="eng-dot" id="eng-dot-1"></span>
+                          <span class="eng-dot" id="eng-dot-2"></span>
+                          <span class="eng-dot" id="eng-dot-3"></span>
+                          <span class="eng-dot" id="eng-dot-4"></span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <div id="split-resizer" class="split-resizer hidden" role="separator" aria-orientation="horizontal" title="Drag to resize panes"></div>
+
+            <section id="filtered-pane" class="pane filtered-pane hidden">
+              <div class="pane-header">
+                <span class="pane-title">Filtered Matches</span>
+                <span id="filtered-pane-meta" class="pane-meta">0 matches</span>
+                <div class="pane-header-spacer"></div>
+                <button id="btn-collapse-filtered" class="btn-ghost" title="Hide filtered view">×</button>
+              </div>
+              <div class="pane-body">
+                <div id="filtered-scroller" class="scroller" tabindex="0">
+                  <div id="filtered-spacer" class="scroller-spacer"></div>
+                  <div id="filtered-viewport" class="scroller-viewport"></div>
+                </div>
+              </div>
+            </section>
+          </main>
+        </div>
+
+        <!-- VIEW 2: Unified Forensic Timeline -->
+        <div id="view-timeline" class="view-panel hidden">
+          <div class="panel-toolbar">
+            <div class="panel-title-block">
+              <h2 class="section-heading">Unified UTC Timeline</h2>
+              <span id="timeline-summary-text" class="muted">Click Re-Analyze to correlate open logs</span>
+            </div>
+            <div class="toolbar-spacer"></div>
+            <label class="inline-label">Noise Filter:
+              <select id="timeline-risk-filter" class="select-input">
+                <option value="30" selected>Suspicious (Score ≥ 30)</option>
+                <option value="60">High Risk Only (Score ≥ 60)</option>
+                <option value="1">Hide Health Noise</option>
+                <option value="0">Show Everything</option>
+              </select>
+            </label>
+            <input id="timeline-search-filter" class="text-input" type="text" placeholder="Filter user, IP, path, stage..." style="width:200px" />
+            <button id="btn-refresh-analysis" class="btn btn-primary">Re-Analyze</button>
+          </div>
+          <div id="timeline-list" class="forensics-scroll"></div>
+        </div>
+
+        <!-- VIEW 3: Evidence Ledger, Clock Skew & Missing Records -->
+        <div id="view-evidence" class="view-panel hidden">
+          <div class="panel-toolbar">
+            <div class="panel-title-block">
+              <h2 class="section-heading">Evidence Ledger &amp; Gaps</h2>
+              <span class="muted">Every claim is backed by clickable [file:line] citations and SHA-256 hashes.</span>
+            </div>
+            <div class="toolbar-spacer"></div>
+            <button id="btn-evidence-report" class="btn btn-outline">Download HTML / PDF</button>
+            <button id="btn-evidence-refresh" class="btn btn-primary">Re-Analyze</button>
+          </div>
+          <div id="evidence-body" class="forensics-scroll evidence-grid"></div>
+        </div>
+
+        <!-- VIEW 4: In-App Forensic Report Viewer -->
+        <div id="view-report" class="view-panel hidden">
+          <div class="panel-toolbar">
+            <div class="panel-title-block">
+              <h2 class="section-heading">Forensic Investigation Report</h2>
+              <span id="report-engine-meta" class="muted">Python-verified evidence with SHA-256 citations</span>
+            </div>
+            <div class="toolbar-spacer"></div>
+            <button id="btn-report-dl-html" class="btn btn-primary" title="Download printable cream white & grey HTML report (Print to PDF)">Download HTML / PDF</button>
+            <button id="btn-report-dl-md" class="btn" title="Download Markdown report">Download .md</button>
+          </div>
+          <div id="report-body" class="forensics-scroll"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Status Bar -->
+    <footer class="status-bar">
+      <span id="stat-size" class="stat-item">—</span>
+      <span id="stat-lines" class="stat-item">0 lines</span>
+      <span id="stat-encoding" class="stat-item">—</span>
+      <span id="stat-indexing" class="stat-item hidden">Indexing…</span>
+      <span id="stat-cursor" class="stat-item">Ln 0</span>
+      <span id="stat-bookmarks" class="stat-item">★ 0</span>
+      <span id="stat-risk" class="stat-item stat-risk hidden">0 suspicious</span>
+      <div class="status-spacer"></div>
+    </footer>
+  </div>
+
+  <!-- FLOATING AI CHATBOX (Template Style!) -->
+  <aside id="chat-drawer" class="chat-drawer hidden" aria-label="CyberTrace AI Assistant">
+    <div class="chat-header">
+      <div class="chat-header-left">
+        <span class="chat-bot-icon" aria-hidden="true">
+          <img src="/logo.png" class="chat-logo-img" alt="" />
+        </span>
+        <div>
+          <div class="chat-title">CyberTrace Assistant</div>
+          <button id="btn-llm-status" class="llm-pill" type="button" title="Configure local LLM">
+            <span class="llm-dot"></span>
+            <span id="llm-status-text">Checking LLM…</span>
+          </button>
+        </div>
+      </div>
+      <div class="chat-header-actions">
+        <button id="btn-llm-settings" class="btn-ghost" title="Local LLM Settings">⚙</button>
+        <button id="btn-chat-close" class="btn-ghost chat-min-btn" title="Minimize chatbox">—</button>
+      </div>
+    </div>
+
+    <div id="chat-messages" class="chat-messages">
+      <div class="chat-msg assistant">
+        <span class="chat-msg-avatar" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="4" y="6" width="16" height="12" rx="3" />
+            <circle cx="9.5" cy="12" r="1.1" fill="currentColor" />
+            <circle cx="14.5" cy="12" r="1.1" fill="currentColor" />
+          </svg>
+        </span>
+        <div class="chat-bubble">
+          <p>Hey! Ready to inspect your laptop logs? I connect clues across all 6 log types, check clock skew and gaps, and cite exact <strong>[file:line]</strong> proof.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Template-style Right-aligned Quick Reply Pills -->
+    <div id="chat-chips" class="chat-chips">
+      <button class="chip" data-q="What happened?">What happened?</button>
+      <button class="chip" data-q="How did the attacker get in?">Initial access</button>
+      <button class="chip" data-q="Are any records missing?">Missing records</button>
+      <button class="chip" data-q="Check clock skew">Clock skew</button>
+      <button class="chip" data-q="Prove all claims">Prove claims</button>
+    </div>
+
+    <!-- Rounded Pill Chat Input with Send Icon -->
+    <form id="chat-form" class="chat-form">
+      <div class="chat-input-pill">
+        <input
+          id="chat-input"
+          class="chat-input"
+          type="text"
+          autocomplete="off"
+          placeholder="Type your question"
+        />
+        <button type="submit" class="chat-send-btn" title="Send question" aria-label="Send question">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
+          </svg>
+        </button>
+      </div>
+    </form>
+  </aside>
+
+  <!-- Floating Circular Orange Toggle Button (Template bottom-right FAB!) -->
+  <button id="chat-fab" class="chat-fab closed" type="button" title="Toggle CyberTrace Assistant (C)" aria-label="Toggle AI Assistant">
+    <span class="fab-icon fab-icon-close" aria-hidden="true">×</span>
+    <span class="fab-icon fab-icon-open" aria-hidden="true">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+      </svg>
+    </span>
+  </button>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- File Browser Modal -->
+  <div id="modal-browser" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-browser-title">
+    <div class="modal-backdrop" data-close="modal-browser"></div>
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <h3 id="modal-browser-title">Open Log File</h3>
+        <button class="btn-ghost" data-close="modal-browser">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="path-bar">
+          <button id="btn-browse-up" class="btn" title="Parent folder">↑ Up</button>
+          <input id="browse-path-input" class="text-input" type="text" placeholder="Enter directory or full file path..." />
+          <button id="btn-browse-go" class="btn">Go</button>
+          <button id="btn-browse-open-direct" class="btn btn-primary">Open Path</button>
+        </div>
+        <div id="browse-list" class="browse-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Go To Line Modal -->
+  <div id="modal-goto" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-goto-title">
+    <div class="modal-backdrop" data-close="modal-goto"></div>
+    <div class="modal-card modal-sm">
+      <div class="modal-header">
+        <h3 id="modal-goto-title">Go to Line</h3>
+        <button class="btn-ghost" data-close="modal-goto">×</button>
+      </div>
+      <div class="modal-body">
+        <form id="form-goto" class="goto-form">
+          <label for="goto-input" id="goto-label">Enter line number (1 – 1)</label>
+          <input id="goto-input" class="text-input" type="number" min="1" placeholder="1" />
+          <div class="modal-footer">
+            <button type="button" class="btn" data-close="modal-goto">Cancel</button>
+            <button type="submit" class="btn btn-primary">Jump</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Highlighters Modal -->
+  <div id="modal-highlighters" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-hl-title">
+    <div class="modal-backdrop" data-close="modal-highlighters"></div>
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <h3 id="modal-hl-title">Syntax Highlighters</h3>
+        <button class="btn-ghost" data-close="modal-highlighters">×</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-hint">Customize regex colors across both Main and Filtered log panes.</p>
+        <div id="hl-rules-list" class="hl-rules-list"></div>
+        <div class="modal-footer">
+          <button id="btn-hl-add" class="btn">+ Add Rule</button>
+          <div class="status-spacer"></div>
+          <button class="btn" data-close="modal-highlighters">Cancel</button>
+          <button id="btn-hl-save" class="btn btn-primary">Save Rules</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Local LLM Settings Modal -->
+  <div id="modal-llm" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-llm-title">
+    <div class="modal-backdrop" data-close="modal-llm"></div>
+    <div class="modal-card modal-md">
+      <div class="modal-header">
+        <h3 id="modal-llm-title">Local LLM Settings</h3>
+        <button class="btn-ghost" data-close="modal-llm">×</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-hint">Connect a private local LLM via <strong>Ollama</strong> or <strong>LM Studio</strong> (no API key needed). Falls back to CyberTrace's built-in evidence engine if no server is running.</p>
+        <div class="goto-form">
+          <label>AI Engine Mode
+            <select id="llm-provider" class="select-input" style="width:100%;margin-top:4px">
+              <option value="auto">Auto (use Ollama / LM Studio if running, else built-in)</option>
+              <option value="ollama">Ollama (http://127.0.0.1:11434)</option>
+              <option value="openai_compat">OpenAI-Compatible Local (LoRA / LM Studio)</option>
+              <option value="offline">Built-in Forensic Engine Only</option>
+            </select>
+          </label>
+          <label>Model Name (blank = auto-pick)
+            <input id="llm-model" class="text-input" type="text" placeholder="cybertrace-ai:latest or qwen3:4b" style="width:100%;margin-top:4px" />
+          </label>
+          <label>Ollama URL
+            <input id="llm-ollama-url" class="text-input" type="text" value="http://127.0.0.1:11434" style="width:100%;margin-top:4px" />
+          </label>
+          <label>OpenAI-Compatible URL
+            <input id="llm-openai-url" class="text-input" type="text" value="http://127.0.0.1:1234/v1" style="width:100%;margin-top:4px" />
+          </label>
+          <div id="llm-detected-box" class="llm-box">Checking local models…</div>
+          <div class="modal-footer">
+            <button type="button" id="btn-llm-refresh" class="btn">Test Connection</button>
+            <button type="button" class="btn" data-close="modal-llm">Cancel</button>
+            <button type="button" id="btn-llm-save" class="btn btn-primary">Save</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shortcuts Modal -->
+  <div id="modal-help" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-help-title">
+    <div class="modal-backdrop" data-close="modal-help"></div>
+    <div class="modal-card modal-md">
+      <div class="modal-header">
+        <h3 id="modal-help-title">Keyboard Shortcuts</h3>
+        <button class="btn-ghost" data-close="modal-help">×</button>
+      </div>
+      <div class="modal-body">
+        <table class="shortcuts-table">
+          <tbody>
+            <tr><td><kbd>/</kbd></td><td>Focus search bar</td></tr>
+            <tr><td><kbd>c</kbd></td><td>Toggle CyberTrace Assistant chatbox</td></tr>
+            <tr><td><kbd>n</kbd> / <kbd>N</kbd></td><td>Jump to next / previous match</td></tr>
+            <tr><td><kbd>j</kbd> / <kbd>k</kbd> or <kbd>↓</kbd> / <kbd>↑</kbd></td><td>Move active line down / up</td></tr>
+            <tr><td><kbd>g</kbd><kbd>g</kbd> / <kbd>Home</kbd></td><td>Jump to top of file</td></tr>
+            <tr><td><kbd>G</kbd> / <kbd>End</kbd></td><td>Jump to bottom of file</td></tr>
+            <tr><td><kbd>m</kbd></td><td>Toggle bookmark on active line</td></tr>
+            <tr><td><kbd>b</kbd></td><td>Jump to next bookmark</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>G</kbd></td><td>Go to line number</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>O</kbd></td><td>Open file browser</td></tr>
+            <tr><td><kbd>?</kbd></td><td>Show this shortcuts dialog</td></tr>
+            <tr><td><kbd>Esc</kbd></td><td>Close dialog / blur input</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

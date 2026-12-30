@@ -1,0 +1,25 @@
+2026-12-30T08:30:06Z host=WKSTN-SAFE-01 user=r.iyer pid=1817 parent=explorer.exe proc=WINWORD.EXE signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:30:40Z host=WKSTN-SAFE-01 user=r.iyer pid=1839 parent=explorer.exe proc=Teams.exe signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:31:16Z host=WKSTN-SAFE-01 user=r.iyer pid=1882 parent=explorer.exe proc=msedge.exe signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:31:51Z host=WKSTN-SAFE-01 user=r.iyer pid=1923 parent=code.exe proc=python.exe signer=PythonSoftware status=OK project=portal-ui
+2026-12-30T08:32:24Z host=WKSTN-SAFE-01 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:33:06Z host=WKSTN-SAFE-01 user=r.iyer pid=2007 parent=explorer.exe proc=OneDrive.exe signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:33:36Z host=WKSTN-SAFE-01 user=r.iyer pid=2037 parent=services.exe proc=TiWorker.exe signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:34:13Z host=WKSTN-SAFE-01 user=r.iyer pid=2064 parent=code.exe proc=git.exe signer=GitForWindows status=OK project=portal-ui
+2026-12-30T08:34:51Z host=WKSTN-SAFE-01 user=r.iyer pid=2120 parent=explorer.exe proc=msedge.exe signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:35:30Z host=WKSTN-SAFE-01 user=r.iyer pid=2154 parent=explorer.exe proc=notepad.exe signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:36:06Z host=WKSTN-SAFE-01 user=r.iyer pid=2179 parent=explorer.exe proc=OUTLOOK.EXE signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:36:36Z host=WKSTN-SAFE-01 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:37:12Z host=WKSTN-SAFE-01 user=r.iyer pid=2273 parent=services.exe proc=TiWorker.exe signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:37:48Z host=WKSTN-SAFE-01 user=r.iyer pid=2306 parent=explorer.exe proc=Teams.exe signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:38:30Z host=WKSTN-SAFE-01 user=r.iyer pid=2325 parent=services.exe proc=svchost.exe signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:39:02Z host=WKSTN-SAFE-01 user=r.iyer pid=2372 parent=code.exe proc=node.exe signer=OpenJS status=OK project=portal-ui
+2026-12-30T08:39:40Z host=WKSTN-SAFE-01 user=r.iyer pid=2395 parent=explorer.exe proc=msedge.exe signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:40:14Z host=WKSTN-SAFE-01 user=r.iyer pid=2446 parent=explorer.exe proc=WINWORD.EXE signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:40:51Z host=WKSTN-SAFE-01 parent=services.exe proc=monitor_agent.exe signer=Internal msg="heartbeat ok"
+2026-12-30T08:41:27Z host=WKSTN-SAFE-01 user=r.iyer pid=2529 parent=explorer.exe proc=code.exe signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:42:06Z host=WKSTN-SAFE-01 user=r.iyer pid=2566 parent=explorer.exe proc=OUTLOOK.EXE signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:42:39Z host=WKSTN-SAFE-01 user=r.iyer pid=2593 parent=explorer.exe proc=WINWORD.EXE signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:43:18Z host=WKSTN-SAFE-01 user=r.iyer pid=2631 parent=explorer.exe proc=OUTLOOK.EXE signer=Microsoft status=OK project=portal-ui
+2026-12-30T08:43:53Z host=WKSTN-SAFE-01 user=r.iyer pid=2662 parent=code.exe proc=node.exe signer=OpenJS status=OK project=portal-ui
+2026-12-30T08:44:24Z host=WKSTN-SAFE-01 user=r.iyer pid=2715 parent=explorer.exe proc=Teams.exe signer=Microsoft status=OK project=portal-ui

@@ -1,0 +1,28 @@
+EventID=6005 | Time=2026-12-30T03:00:00Z | Level=Information | Source=EventLog | Host=WIN-SRV-19 | User=j.patel | Desc=The Event log service was started.
+EventID=19 | Time=2026-12-30T03:00:39Z | Level=Information | Source=WindowsUpdateClient | Host=WIN-SRV-19 | User=j.patel | Desc=Installation Successful: Security Intelligence Update.
+EventID=44 | Time=2026-12-30T03:01:16Z | Level=Information | Source=WindowsUpdateClient | Host=WIN-SRV-19 | User=j.patel | Desc=Windows Update started downloading an update.
+EventID=1000 | Time=2026-12-30T03:01:49Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WIN-SRV-19 | User=j.patel | Desc=Scan has started for scheduled quick check.
+EventID=1001 | Time=2026-12-30T03:02:28Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WIN-SRV-19 | User=j.patel | Desc=Scan has finished with zero threats found.
+EventID=1151 | Time=2026-12-30T03:03:02Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WIN-SRV-19 | User=j.patel | Desc=Endpoint Protection client health report is OK.
+EventID=37 | Time=2026-12-30T03:03:41Z | Level=Information | Source=Microsoft-Windows-Time-Service | Host=WIN-SRV-19 | User=j.patel | Desc=The time provider NtpClient is receiving valid time data.
+EventID=158 | Time=2026-12-30T03:04:17Z | Level=Information | Source=Microsoft-Windows-Time-Service | Host=WIN-SRV-19 | User=j.patel | Desc=The time provider VMICTimeProvider indicated normal sync.
+EventID=400 | Time=2026-12-30T03:04:53Z | Level=Information | Source=Microsoft-Windows-WinINet | Host=WIN-SRV-19 | User=j.patel | Desc=Network profile switched to managed corporate LAN.
+EventID=1014 | Time=2026-12-30T03:05:29Z | Level=Information | Source=Microsoft-Windows-DNS-Client | Host=WIN-SRV-19 | User=j.patel | Desc=Name resolution completed for intranet.corp.local.
+EventID=4625 | Time=2026-12-30T03:06:00Z | Host=WIN-SRV-19 | Count=3 | Desc=Cached credential refresh after password rotation.
+EventID=100 | Time=2026-12-30T03:06:38Z | Level=Information | Source=Microsoft-Windows-TaskScheduler | Host=WIN-SRV-19 | User=j.patel | Desc=Scheduled maintenance task completed normally.
+EventID=6005 | Time=2026-12-30T03:07:14Z | Level=Information | Source=EventLog | Host=WIN-SRV-19 | User=j.patel | Desc=The Event log service was started.
+EventID=19 | Time=2026-12-30T03:07:48Z | Level=Information | Source=WindowsUpdateClient | Host=WIN-SRV-19 | User=j.patel | Desc=Installation Successful: Security Intelligence Update.
+EventID=44 | Time=2026-12-30T03:08:28Z | Level=Information | Source=WindowsUpdateClient | Host=WIN-SRV-19 | User=j.patel | Desc=Windows Update started downloading an update.
+EventID=1000 | Time=2026-12-30T03:09:05Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WIN-SRV-19 | User=j.patel | Desc=Scan has started for scheduled quick check.
+EventID=1001 | Time=2026-12-30T03:09:41Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WIN-SRV-19 | User=j.patel | Desc=Scan has finished with zero threats found.
+EventID=1151 | Time=2026-12-30T03:10:15Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WIN-SRV-19 | User=j.patel | Desc=Endpoint Protection client health report is OK.
+EventID=37 | Time=2026-12-30T03:10:49Z | Level=Information | Source=Microsoft-Windows-Time-Service | Host=WIN-SRV-19 | User=j.patel | Desc=The time provider NtpClient is receiving valid time data.
+EventID=158 | Time=2026-12-30T03:11:29Z | Level=Information | Source=Microsoft-Windows-Time-Service | Host=WIN-SRV-19 | User=j.patel | Desc=The time provider VMICTimeProvider indicated normal sync.
+EventID=400 | Time=2026-12-30T03:12:05Z | Level=Information | Source=Microsoft-Windows-WinINet | Host=WIN-SRV-19 | User=j.patel | Desc=Network profile switched to managed corporate LAN.
+EventID=1102 | Time=2026-12-30T03:12:36Z | Source=Microsoft-Windows-Eventlog | Host=WIN-SRV-19 | Desc=The audit log was cleared.
+EventID=7045 | Time=2026-12-30T03:13:12Z | Source=Service Control Manager | Host=WIN-SRV-19 | Desc=A new service was installed: WinUpdateSvcHelper.
+EventID=100 | Time=2026-12-30T03:13:49Z | Level=Information | Source=Microsoft-Windows-TaskScheduler | Host=WIN-SRV-19 | User=j.patel | Desc=Scheduled maintenance task completed normally.
+EventID=6005 | Time=2026-12-30T03:14:29Z | Level=Information | Source=EventLog | Host=WIN-SRV-19 | User=j.patel | Desc=The Event log service was started.
+EventID=19 | Time=2026-12-30T03:15:01Z | Level=Information | Source=WindowsUpdateClient | Host=WIN-SRV-19 | User=j.patel | Desc=Installation Successful: Security Intelligence Update.
+EventID=44 | Time=2026-12-30T03:15:36Z | Level=Information | Source=WindowsUpdateClient | Host=WIN-SRV-19 | User=j.patel | Desc=Windows Update started downloading an update.
+EventID=1000 | Time=2026-12-30T03:16:12Z | Level=Information | Source=Microsoft-Windows-WindowsDefender | Host=WIN-SRV-19 | User=j.patel | Desc=Scan has started for scheduled quick check.

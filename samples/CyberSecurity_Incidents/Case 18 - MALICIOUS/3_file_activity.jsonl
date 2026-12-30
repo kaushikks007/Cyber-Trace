@@ -1,0 +1,28 @@
+{"ts": "2026-12-30T03:00:05Z", "host": "SRV-BKP-01", "user": "svc_backup", "action": "READ", "path": "C:\\Projects\\siem-bridge\\src\\app.py", "bytes": 197353, "level": "INFO"}
+{"ts": "2026-12-30T03:00:39Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "STAT", "path": "C:\\Projects\\siem-bridge\\src\\index.js", "bytes": 161597, "level": "INFO"}
+{"ts": "2026-12-30T03:01:17Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "CREATE", "path": "C:\\Projects\\siem-bridge\\tests\\unit_test.py", "bytes": 213897, "level": "INFO"}
+{"ts": "2026-12-30T03:01:51Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "MODIFY", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 36729, "level": "INFO"}
+{"ts": "2026-12-30T03:02:28Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "STAT", "path": "C:\\Projects\\siem-bridge\\src\\index.js", "bytes": 140442, "level": "INFO"}
+{"ts": "2026-12-30T03:03:05Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "MODIFY", "path": "D:\\Shares\\team\\meeting_summary.txt", "bytes": 53945, "level": "INFO"}
+{"ts": "2026-12-30T03:03:41Z", "host": "SRV-BKP-01", "user": "svc_backup", "action": "READ", "path": "C:\\Users\\j.patel\\Documents\\weekly_plan.xlsx", "bytes": 32225, "level": "INFO"}
+{"ts": "2026-12-30T03:04:15Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "READ", "path": "C:\\Users\\j.patel\\Documents\\weekly_plan.xlsx", "bytes": 61200, "level": "INFO"}
+{"ts": "2026-12-30T03:04:51Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "MODIFY", "path": "C:\\Users\\j.patel\\Documents\\sprint_notes.docx", "bytes": 157225, "level": "INFO"}
+{"ts": "2026-12-30T03:05:24Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "MODIFY", "path": "C:\\Projects\\siem-bridge\\tests\\unit_test.py", "bytes": 231808, "level": "INFO"}
+{"ts": "2026-12-30T03:06:00Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "READ", "path": "C:\\Projects\\siem-bridge\\tests\\unit_test.py", "bytes": 138361, "level": "INFO"}
+{"ts": "2026-12-30T03:06:38Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "READ", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 62491, "level": "INFO"}
+{"ts": "2026-12-30T03:07:12Z", "host": "WIN-SRV-18", "user": "sec_svc", "action": "READ_AUDIT", "path": "\\\\filesrv\\finance\\q4_summary.xlsx", "bytes": 62400}
+{"ts": "2026-12-30T03:07:53Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "MODIFY", "path": "D:\\Shares\\team\\meeting_summary.txt", "bytes": 43014, "level": "INFO"}
+{"ts": "2026-12-30T03:08:26Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "CREATE", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 176561, "level": "INFO"}
+{"ts": "2026-12-30T03:09:02Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "STAT", "path": "C:\\Users\\j.patel\\Documents\\sprint_notes.docx", "bytes": 59605, "level": "INFO"}
+{"ts": "2026-12-30T03:09:39Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "MODIFY", "path": "C:\\Projects\\siem-bridge\\src\\app.py", "bytes": 223635, "level": "INFO"}
+{"ts": "2026-12-30T03:10:15Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "READ", "path": "C:\\Projects\\siem-bridge\\README.md", "bytes": 166062, "level": "INFO"}
+{"ts": "2026-12-30T03:10:50Z", "host": "SRV-BKP-01", "user": "svc_backup", "action": "READ", "path": "C:\\Projects\\siem-bridge\\src\\index.js", "bytes": 113467, "level": "INFO"}
+{"ts": "2026-12-30T03:11:24Z", "host": "WIN-SRV-18", "user": "sec_svc", "action": "ENCRYPT_WRITE", "path": "C:\\Shares\\payroll.xlsx.locked", "bytes": 914200}
+{"ts": "2026-12-30T03:12:00Z", "host": "WIN-SRV-18", "user": "sec_svc", "action": "CREATE", "path": "C:\\Shares\\RESTORE_FILES_README.txt", "bytes": 840}
+{"ts": "2026-12-30T03:12:38Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "MODIFY", "path": "C:\\Projects\\siem-bridge\\README.md", "bytes": 132262, "level": "INFO"}
+{"ts": "2026-12-30T03:13:12Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "READ", "path": "C:\\Projects\\siem-bridge\\tests\\unit_test.py", "bytes": 128599, "level": "INFO"}
+{"ts": "2026-12-30T03:13:48Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "CREATE", "path": "D:\\Shares\\docs\\handbook.pdf", "bytes": 62584, "level": "INFO"}
+{"ts": "2026-12-30T03:14:24Z", "host": "SRV-BKP-01", "user": "svc_backup", "action": "READ", "path": "C:\\Projects\\siem-bridge\\src\\app.py", "bytes": 237190, "level": "INFO"}
+{"ts": "2026-12-30T03:15:05Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "READ", "path": "C:\\Users\\j.patel\\Documents\\weekly_plan.xlsx", "bytes": 146466, "level": "INFO"}
+{"ts": "2026-12-30T03:15:41Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "READ", "path": "C:\\Projects\\siem-bridge\\tests\\unit_test.py", "bytes": 14027, "level": "INFO"}
+{"ts": "2026-12-30T03:16:13Z", "host": "WIN-SRV-18", "user": "j.patel", "action": "MODIFY", "path": "C:\\Users\\j.patel\\Documents\\weekly_plan.xlsx", "bytes": 239200, "level": "INFO"}

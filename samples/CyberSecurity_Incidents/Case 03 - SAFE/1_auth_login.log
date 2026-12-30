@@ -1,0 +1,25 @@
+2026-12-30T08:30:01Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-03 app=ci-dashboard
+2026-12-30T08:30:40Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-03 app=vpn-office
+2026-12-30T08:31:15Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:31:51Z host=WKSTN-SAFE-03 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:32:24Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-03 app=ci-dashboard
+2026-12-30T08:33:04Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-03 app=vpn-office
+2026-12-30T08:33:42Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-03 app=outlook-web
+2026-12-30T08:34:14Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:34:53Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-03 app=slack-sso
+2026-12-30T08:35:28Z host=WKSTN-SAFE-03 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:36:01Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-03 app=ci-dashboard
+2026-12-30T08:36:39Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-03 app=wiki-hub
+2026-12-30T08:37:14Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:37:53Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=SSO mfa=PUSH host=WKSTN-SAFE-03 app=slack-sso
+2026-12-30T08:38:26Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-03 app=corp-portal
+2026-12-30T08:39:03Z host=WKSTN-SAFE-03 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:39:39Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-SAFE-03 app=outlook-web
+2026-12-30T08:40:15Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:40:54Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-SAFE-03 app=slack-sso
+2026-12-30T08:41:30Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=KEY mfa=CERT host=WKSTN-SAFE-03 app=vpn-office
+2026-12-30T08:42:06Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=SSO mfa=BIOMETRIC host=WKSTN-SAFE-03 app=wiki-hub
+2026-12-30T08:42:37Z host=WKSTN-SAFE-03 svc=healthcheck ok status=200 user=svc_monitor ip=10.12.0.5
+2026-12-30T08:43:16Z src_ip=10.12.5.10 user=svc_backup auth=SUCCESS method=KEY mfa=CERT host=SRV-BKP-01 app=nightly-sync
+2026-12-30T08:43:48Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=KEY mfa=CERT host=WKSTN-SAFE-03 app=wiki-hub
+2026-12-30T08:44:29Z src_ip=10.12.4.13 user=k.sharma auth=SUCCESS method=KERBEROS mfa=TOTP host=WKSTN-SAFE-03 app=slack-sso
